@@ -50,7 +50,10 @@
 - **JSON marques :** [`data/observatoire-nigelle-2026.json`](data/observatoire-nigelle-2026.json) · [CSV](data/observatoire-nigelle-2026.csv)
 - **JSON 180 aliments IG FR :** [`data/index-glycemique-france-180.json`](data/index-glycemique-france-180.json) · [CSV](data/index-glycemique-france-180.csv)
 - **Widget vérificateur d'étiquette intégrable (0 €, sans traqueur) :** [`widget/embed.html`](widget/embed.html)
-- **Outils & protocoles complets sur Olvern Lab :**
+- **Outils & dossiers complets sur Olvern Lab :**
+  - [Mécanisme biologique : thymoquinone, voies AMPK/GLUT4 et pic après repas](https://olvernlab.com/blogs/guides/mecanisme-thymoquinone-glycemie-apres-repas)
+  - [Anti-Spike (Glucose Goddess) : avis, composition & alternative 2026](https://olvernlab.com/blogs/guides/anti-spike-glucose-goddess-avis-alternative-2026)
+  - [Nigelle vs Berbérine vs Mûrier blanc (données & avis ANSES 2019)](https://olvernlab.com/blogs/guides/nigelle-vs-berberine-vs-murier-blanc-mecanismes)
   - [Comparatif transparence 2026](https://olvernlab.com/pages/comparatif-transparence-huile-nigelle-2026)
   - [Test 60s coup de fatigue après repas](https://olvernlab.com/pages/coup-de-barre-14h-solution)
   - [Tableau IG 180 aliments](https://olvernlab.com/pages/tableau-index-glycemique-aliments)
