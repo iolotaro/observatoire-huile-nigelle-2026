@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Observatoire Huile de Nigelle 2026 &amp; Index Glycémique France (Open Data)</title>
+  <meta name="description" content="Audit public d'étiquettes de 22 marques d'huile de nigelle en capsules (FR, DE, UK, US) et moteur ouvert de 180 aliments à index glycémique français + calculateur HbA1c.">
+  <style>
+    :root { --bg:#ffffff; --fg:#0e0f0e; --acc:#1f4d2e; --muted:#5a625c; --line:#e3e7e4; --soft:#f7f9f7; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--fg); line-height:1.55; }
+    .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 64px; }
+    header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:24px; }
+    .eyebrow { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--acc); font-weight:700; }
+    h1 { font-size:28px; margin:6px 0 10px; line-height:1.2; }
+    .sub { color:var(--muted); max-width:780px; margin:0 0 14px; font-size:15px; }
+    .tabs { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 22px; }
+    .tab { border:1px solid var(--line); background:#fff; color:var(--fg); padding:9px 16px; border-radius:6px; cursor:pointer; font-weight:600; font-size:14px; }
+    .tab.active { background:var(--acc); color:#fff; border-color:var(--acc); }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px; align-items:center; }
+    input[type=search], select, input[type=number] { padding:9px 12px; border:1px solid var(--line); border-radius:6px; font-size:14px; background:#fff; color:var(--fg); }
+    input[type=search] { min-width:240px; flex:1; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:10px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); background:var(--soft); position:sticky; top:0; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; font-weight:600; border:1px solid var(--line); }
+    .pill-ok { background:#edf5ef; color:#1f4d2e; border-color:#c6decb; }
+    .pill-warn { background:#f5f5f5; color:#555; }
+    .box { border:1px solid var(--line); border-radius:8px; padding:18px; background:var(--soft); margin:20px 0; }
+    .btn { display:inline-block; background:var(--acc); color:#fff; text-decoration:none; padding:10px 16px; border-radius:6px; font-weight:600; font-size:14px; }
+    .hidden { display:none; }
+    footer { margin-top:42px; padding-top:18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Open Data · Audit &amp; Utilitaires Gratuits (MIT)</div>
+    <h1>Observatoire Huile de Nigelle 2026 &amp; Index Glycémique France</h1>
+    <p class="sub">Base ouverte et vérifiable compilant les étiquettes publiques de <strong>22 marques d’huile de nigelle en capsules</strong> (France, Allemagne, UK, US) ainsi que l’index glycémique de <strong>180 aliments français</strong> (références Atkinson / ANSES Ciqual).</p>
+    <div>
+      <a class="btn" href="https://olvernlab.com/pages/comparatif-transparence-huile-nigelle-2026" target="_blank" rel="noopener">Guide complet &amp; critères d'achat</a>
+      &nbsp;
+      <a href="https://olvernlab.com/pages/coup-de-barre-14h-solution" target="_blank" rel="noopener" style="color:#1f4d2e;font-weight:600;font-size:14px;">Test gratuit 60s : fatigue après repas</a>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('obs', this)">1. Observatoire 22 Marques (FR/DE/UK/US)</button>
+    <button class="tab" onclick="showTab('ig', this)">2. Index Glycémique 180 Aliments + HbA1c</button>
+    <button class="tab" onclick="showTab('widget', this)">3. Widget Intégrable Gratuit</button>
+  </div>
+
+  <section id="tab-obs">
+    <div class="controls">
+      <input type="search" id="obs-q" placeholder="Filtrer par marque, origine (Éthiopie, Égypte)..." oninput="renderObs()">
+      <select id="obs-pay" onchange="renderObs()">
+        <option value="">Tous pays</option>
+        <option value="FR">France (FR)</option>
+        <option value="DE">Allemagne (DE)</option>
+        <option value="UK">Royaume-Uni (UK)</option>
+        <option value="US">États-Unis (US)</option>
+      </select>
+      <label style="font-size:14px"><input type="checkbox" id="obs-vegan" onchange="renderObs()"> Végétale / Vegan uniquement</label>
+    </div>
+    <div style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr><th>Marque</th><th>Pays</th><th>Enveloppe</th><th>Origine</th><th>Extraction &amp; Thymoquinone</th><th>Prix repère</th></tr>
+        </thead>
+        <tbody id="obs-body"></tbody>
+      </table>
+    </div>
+    <p style="font-size:12.5px;color:var(--muted);margin-top:12px">Source JSON directe : <a href="./data/observatoire-nigelle-2026.json">observatoire-nigelle-2026.json</a> · <a href="./data/observatoire-nigelle-2026.csv">CSV</a>. Transparence éditoriale : cet observatoire est compilé et maintenu par Olvern Lab à partir des mentions publiques vérifiées le 08/12/2026 (« Non communiqué » lorsque la marque ne l’affiche pas).</p>
+  </section>
+
+  <section id="tab-ig" class="hidden">
+    <div class="box">
+      <strong>Calculateur rapide HbA1c → Glycémie moyenne (formule ADAG Nathan 2008)</strong><br><br>
+      HbA1c (%) : <input type="number" id="hba1c-in" step="0.1" min="4" max="14" value="5.7" oninput="calcHb()">
+      <span id="hba1c-out" style="margin-left:12px;font-weight:700;color:#1f4d2e"></span>
+    </div>
+    <div class="controls">
+      <input type="search" id="ig-q" placeholder="Rechercher un aliment (ex: riz basmati, baguette, lentilles)..." oninput="renderIg()">
+      <select id="ig-cat" onchange="renderIg()"><option value="">Toutes catégories</option></select>
+    </div>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Aliment</th><th>Catégorie</th><th>IG</th><th>Portion</th><th>Charge Glycémique</th></tr></thead>
+        <tbody id="ig-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-widget" class="hidden">
+    <div class="box">
+      <h3>Intégrer le vérificateur d’étiquette sur votre blog ou site santé (0 €)</h3>
+      <p>Code iframe autonome sans cookie ni traqueur :</p>
+      <pre style="background:#fff;padding:12px;border:1px solid var(--line);overflow-x:auto;font-size:12.5px">&lt;iframe src="https://iolotaro.github.io/observatoire-huile-nigelle-2026/widget/embed.html" width="100%" height="290" style="border:0;max-width:540px"&gt;&lt;/iframe&gt;</pre>
+      <div id="olvern-nigelle-checker"></div>
+    </div>
+  </section>
+
+  <footer>
+    Licence MIT · Code &amp; JSON hébergés sur <a href="https://github.com/iolotaro/observatoire-huile-nigelle-2026" target="_blank" rel="noopener">GitHub</a> · Projet initié par <a href="https://olvernlab.com" target="_blank" rel="noopener">Olvern Lab</a> (données informatives, ne remplace pas un avis médical).
+  </footer>
+</div>
+<script src="./widget/purity-checker.js"></script>
+<script>
+let OBS = [], IG = [];
+function showTab(name, btn){
+  ['obs','ig','widget'].forEach(t => document.getElementById('tab-'+t).classList.toggle('hidden', t!==name));
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function calcHb(){
+  const a = parseFloat(document.getElementById('hba1c-in').value || '5.7');
+  const mg = Math.round(28.7 * a - 46.7);
+  const gl = (mg / 100).toFixed(2);
+  document.getElementById('hba1c-out').textContent = `≈ ${mg} mg/dL (${gl} g/L)`;
+}
+function renderObs(){
+  const q = document.getElementById('obs-q').value.toLowerCase();
+  const pay = document.getElementById('obs-pay').value;
+  const veg = document.getElementById('obs-vegan').checked;
+  const rows = OBS.filter(b =>
+    (!pay || b.pays === pay) &&
+    (!veg || b.vegan === true) &&
+    (!q || JSON.stringify(b).toLowerCase().includes(q))
+  );
+  document.getElementById('obs-body').innerHTML = rows.map(b => `
+    <tr>
+      <td><strong><a href="${b.url}" target="_blank" rel="noopener nofollow" style="color:#0e0f0e">${b.marque}</a></strong></td>
+      <td>${b.pays}</td>
+      <td><span class="pill ${b.vegan===true?'pill-ok':'pill-warn'}">${b.enveloppe}</span></td>
+      <td>${b.origine_graine}</td>
+      <td>${b.extraction}<br><small style="color:#5a625c">${b.tq_affichee}</small></td>
+      <td>${b.prix_repere}</td>
+    </tr>
+  `).join('');
+}
+function renderIg(){
+  const q = document.getElementById('ig-q').value.toLowerCase();
+  const cat = document.getElementById('ig-cat').value;
+  const rows = IG.filter(a => (!cat || a.categorie === cat) && (!q || (a.nom||'').toLowerCase().includes(q))).slice(0, 120);
+  document.getElementById('ig-body').innerHTML = rows.map(a => `
+    <tr><td><strong>${a.nom}</strong></td><td>${a.categorie||''}</td><td>${a.ig}</td><td>${a.portion_std_g||'-'} g</td><td>${a.cg_portion||'-'}</td></tr>
+  `).join('');
+}
+fetch('./data/observatoire-nigelle-2026.json').then(r=>r.json()).then(d=>{ OBS = d.brands||[]; renderObs(); });
+fetch('./data/index-glycemique-france-180.json').then(r=>r.json()).then(d=>{
+  IG = d.aliments||[];
+  const cats = [...new Set(IG.map(x=>x.categorie).filter(Boolean))].sort();
+  const sel = document.getElementById('ig-cat');
+  cats.forEach(c => { const o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
+  renderIg();
+});
+calcHb();
+</script>
+</body>
+</html>

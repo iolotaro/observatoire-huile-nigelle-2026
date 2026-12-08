@@ -1,0 +1,3250 @@
+{
+  "version": "2026-12-07",
+  "sources": [
+    "Atkinson et al. Am J Clin Nutr 2021 (International GI Tables)",
+    "ANSES Table Ciqual"
+  ],
+  "count": 180,
+  "aliments": [
+    {
+      "slug": "baguette-blanche",
+      "nom": "Baguette blanche traditionnelle",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 78,
+      "niveau": "eleve",
+      "glucides_100g": 56.0,
+      "fibres_100g": 2.8,
+      "portion_std_g": 60,
+      "cg_portion": 26.2,
+      "astuces": [
+        "Ne jamais manger baguette blanche traditionnelle seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain intégral au levain (IG 48)."
+      ],
+      "alternative_ig_bas": "Pain intégral au levain (IG 48)",
+      "vague": 1
+    },
+    {
+      "slug": "pain-complet",
+      "nom": "Pain complet",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 45.0,
+      "fibres_100g": 6.8,
+      "portion_std_g": 60,
+      "cg_portion": 17.6,
+      "astuces": [
+        "Ne jamais manger pain complet seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain intégral au levain pur (IG 45)."
+      ],
+      "alternative_ig_bas": "Pain intégral au levain pur (IG 45)",
+      "vague": 1
+    },
+    {
+      "slug": "pain-au-levain",
+      "nom": "Pain au levain naturel",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 52,
+      "niveau": "bas",
+      "glucides_100g": 48.0,
+      "fibres_100g": 4.2,
+      "portion_std_g": 60,
+      "cg_portion": 15.0,
+      "astuces": [
+        "Ne jamais manger pain au levain naturel seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain de seigle intégral au levain (IG 45)."
+      ],
+      "alternative_ig_bas": "Pain de seigle intégral au levain (IG 45)",
+      "vague": 1
+    },
+    {
+      "slug": "riz-basmati",
+      "nom": "Riz basmati blanc cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 50,
+      "niveau": "bas",
+      "glucides_100g": 27.5,
+      "fibres_100g": 0.6,
+      "portion_std_g": 150,
+      "cg_portion": 20.6,
+      "astuces": [
+        "Cuire riz basmati blanc cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir riz basmati blanc cuit 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Riz basmati complet (IG 45)."
+      ],
+      "alternative_ig_bas": "Riz basmati complet (IG 45)",
+      "vague": 1
+    },
+    {
+      "slug": "riz-blanc",
+      "nom": "Riz blanc classique cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 72,
+      "niveau": "eleve",
+      "glucides_100g": 28.0,
+      "fibres_100g": 0.4,
+      "portion_std_g": 150,
+      "cg_portion": 30.2,
+      "astuces": [
+        "Cuire riz blanc classique cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir riz blanc classique cuit 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Riz basmati ou riz complet (IG 45–50)."
+      ],
+      "alternative_ig_bas": "Riz basmati ou riz complet (IG 45–50)",
+      "vague": 1
+    },
+    {
+      "slug": "pates-blanches-al-dente",
+      "nom": "Pâtes blanches cuites al dente",
+      "categorie": "Féculents & Céréales",
+      "ig": 49,
+      "niveau": "bas",
+      "glucides_100g": 25.0,
+      "fibres_100g": 1.5,
+      "portion_std_g": 150,
+      "cg_portion": 18.4,
+      "astuces": [
+        "Cuire pâtes blanches cuites al dente al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir pâtes blanches cuites al dente 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Pâtes complètes al dente (IG 40)."
+      ],
+      "alternative_ig_bas": "Pâtes complètes al dente (IG 40)",
+      "vague": 1
+    },
+    {
+      "slug": "pates-completes",
+      "nom": "Pâtes complètes cuites al dente",
+      "categorie": "Féculents & Céréales",
+      "ig": 40,
+      "niveau": "bas",
+      "glucides_100g": 22.5,
+      "fibres_100g": 4.2,
+      "portion_std_g": 150,
+      "cg_portion": 13.5,
+      "astuces": [
+        "Cuire pâtes complètes cuites al dente al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir pâtes complètes cuites al dente 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Pâtes de lentilles corail (IG 28)."
+      ],
+      "alternative_ig_bas": "Pâtes de lentilles corail (IG 28)",
+      "vague": 1
+    },
+    {
+      "slug": "pomme-de-terre-vapeur",
+      "nom": "Pomme de terre à la vapeur (avec peau)",
+      "categorie": "Féculents & Céréales",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 17.5,
+      "fibres_100g": 1.8,
+      "portion_std_g": 150,
+      "cg_portion": 17.1,
+      "astuces": [
+        "Cuire pomme de terre à la vapeur (avec peau) al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir pomme de terre à la vapeur (avec peau) 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Patate douce vapeur (IG 46) ou lentilles (IG 28)."
+      ],
+      "alternative_ig_bas": "Patate douce vapeur (IG 46) ou lentilles (IG 28)",
+      "vague": 1
+    },
+    {
+      "slug": "puree-pommes-de-terre",
+      "nom": "Purée de pommes de terre",
+      "categorie": "Féculents & Céréales",
+      "ig": 85,
+      "niveau": "eleve",
+      "glucides_100g": 15.0,
+      "fibres_100g": 1.4,
+      "portion_std_g": 200,
+      "cg_portion": 25.5,
+      "astuces": [
+        "Cuire purée de pommes de terre al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir purée de pommes de terre 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Purée de patate douce ou céleri-rave (IG 15)."
+      ],
+      "alternative_ig_bas": "Purée de patate douce ou céleri-rave (IG 15)",
+      "vague": 1
+    },
+    {
+      "slug": "patate-douce",
+      "nom": "Patate douce cuite à la vapeur",
+      "categorie": "Féculents & Céréales",
+      "ig": 46,
+      "niveau": "bas",
+      "glucides_100g": 17.0,
+      "fibres_100g": 3.0,
+      "portion_std_g": 150,
+      "cg_portion": 11.7,
+      "astuces": [
+        "Cuire patate douce cuite à la vapeur al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir patate douce cuite à la vapeur 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Courge butternut rôtie (IG 51)."
+      ],
+      "alternative_ig_bas": "Courge butternut rôtie (IG 51)",
+      "vague": 1
+    },
+    {
+      "slug": "flocons-d-avoine",
+      "nom": "Flocons d'avoine (nature, peu cuits)",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 55,
+      "niveau": "bas",
+      "glucides_100g": 58.7,
+      "fibres_100g": 10.0,
+      "portion_std_g": 45,
+      "cg_portion": 14.5,
+      "astuces": [
+        "Éviter flocons d'avoine (nature, peu cuits) seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Son d'avoine ou graines de chia (IG 15)."
+      ],
+      "alternative_ig_bas": "Son d'avoine ou graines de chia (IG 15)",
+      "vague": 1
+    },
+    {
+      "slug": "banane-mure",
+      "nom": "Banane mûre (tigrée)",
+      "categorie": "Fruits",
+      "ig": 62,
+      "niveau": "moyen",
+      "glucides_100g": 20.5,
+      "fibres_100g": 2.6,
+      "portion_std_g": 120,
+      "cg_portion": 15.3,
+      "astuces": [
+        "Manger banane mûre (tigrée) entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer banane mûre (tigrée) en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Banane juste jaune (IG 42) ou pomme (IG 36)."
+      ],
+      "alternative_ig_bas": "Banane juste jaune (IG 42) ou pomme (IG 36)",
+      "vague": 1
+    },
+    {
+      "slug": "pomme",
+      "nom": "Pomme fraîche entière (avec peau)",
+      "categorie": "Fruits",
+      "ig": 36,
+      "niveau": "bas",
+      "glucides_100g": 11.6,
+      "fibres_100g": 2.4,
+      "portion_std_g": 150,
+      "cg_portion": 6.3,
+      "astuces": [
+        "Manger pomme fraîche entière (avec peau) entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer pomme fraîche entière (avec peau) en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Poire entière ou framboises (IG 25)."
+      ],
+      "alternative_ig_bas": "Poire entière ou framboises (IG 25)",
+      "vague": 1
+    },
+    {
+      "slug": "raisin",
+      "nom": "Raisin frais",
+      "categorie": "Fruits",
+      "ig": 53,
+      "niveau": "bas",
+      "glucides_100g": 16.0,
+      "fibres_100g": 0.9,
+      "portion_std_g": 125,
+      "cg_portion": 10.6,
+      "astuces": [
+        "Préférer le fruit entier frais avec sa peau et ses fibres plutôt qu'une forme concentrée ou liquide comme raisin frais.",
+        "Prendre raisin frais uniquement en dessert après un repas complet contenant fibres et protéines, jamais à jeun à 10 h ou 16 h.",
+        "Associer à une poignée d'oléagineux (amandes, noix) ou basculer sur : Myrtilles ou fraises fraîches (IG 25)."
+      ],
+      "alternative_ig_bas": "Myrtilles ou fraises fraîches (IG 25)",
+      "vague": 1
+    },
+    {
+      "slug": "dattes",
+      "nom": "Dattes séchées",
+      "categorie": "Fruits",
+      "ig": 62,
+      "niveau": "moyen",
+      "glucides_100g": 65.0,
+      "fibres_100g": 7.3,
+      "portion_std_g": 30,
+      "cg_portion": 12.1,
+      "astuces": [
+        "Préférer le fruit entier frais avec sa peau et ses fibres plutôt qu'une forme concentrée ou liquide comme dattes séchées.",
+        "Prendre dattes séchées uniquement en dessert après un repas complet contenant fibres et protéines, jamais à jeun à 10 h ou 16 h.",
+        "Associer à une poignée d'oléagineux (amandes, noix) ou basculer sur : Abricots secs moelleux (IG 32) ou noix."
+      ],
+      "alternative_ig_bas": "Abricots secs moelleux (IG 32) ou noix",
+      "vague": 1
+    },
+    {
+      "slug": "pasteque",
+      "nom": "Pastèque fraîche",
+      "categorie": "Fruits",
+      "ig": 72,
+      "niveau": "eleve",
+      "glucides_100g": 7.5,
+      "fibres_100g": 0.4,
+      "portion_std_g": 200,
+      "cg_portion": 10.8,
+      "astuces": [
+        "Manger pastèque fraîche entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer pastèque fraîche en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Melon charentais ou fraises (IG 25–45)."
+      ],
+      "alternative_ig_bas": "Melon charentais ou fraises (IG 25–45)",
+      "vague": 1
+    },
+    {
+      "slug": "lentilles-vertes",
+      "nom": "Lentilles vertes cuites",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 28,
+      "niveau": "bas",
+      "glucides_100g": 16.0,
+      "fibres_100g": 7.9,
+      "portion_std_g": 150,
+      "cg_portion": 6.7,
+      "astuces": [
+        "Démarrer le repas par lentilles vertes cuites crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur lentilles vertes cuites ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Déjà un féculent référence à IG très bas."
+      ],
+      "alternative_ig_bas": "Déjà un féculent référence à IG très bas",
+      "vague": 1
+    },
+    {
+      "slug": "pois-chiches",
+      "nom": "Pois chiches cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 33,
+      "niveau": "bas",
+      "glucides_100g": 18.5,
+      "fibres_100g": 7.0,
+      "portion_std_g": 150,
+      "cg_portion": 9.2,
+      "astuces": [
+        "Démarrer le repas par pois chiches cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur pois chiches cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Lentilles corail ou haricots rouges (IG 26–29)."
+      ],
+      "alternative_ig_bas": "Lentilles corail ou haricots rouges (IG 26–29)",
+      "vague": 1
+    },
+    {
+      "slug": "quinoa",
+      "nom": "Quinoa cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 53,
+      "niveau": "bas",
+      "glucides_100g": 21.3,
+      "fibres_100g": 2.8,
+      "portion_std_g": 150,
+      "cg_portion": 16.9,
+      "astuces": [
+        "Cuire quinoa cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer quinoa cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Sarrasin kasha ou boulgour complet (IG 40–45)."
+      ],
+      "alternative_ig_bas": "Sarrasin kasha ou boulgour complet (IG 40–45)",
+      "vague": 1
+    },
+    {
+      "slug": "semoule-couscous",
+      "nom": "Semoule de couscous cuite",
+      "categorie": "Féculents & Céréales",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 23.2,
+      "fibres_100g": 1.4,
+      "portion_std_g": 150,
+      "cg_portion": 22.6,
+      "astuces": [
+        "Cuire semoule de couscous cuite al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir semoule de couscous cuite 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Boulgour de blé complet (IG 45) ou quinoa."
+      ],
+      "alternative_ig_bas": "Boulgour de blé complet (IG 45) ou quinoa",
+      "vague": 1
+    },
+    {
+      "slug": "croissant",
+      "nom": "Croissant au beurre",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 67,
+      "niveau": "moyen",
+      "glucides_100g": 45.0,
+      "fibres_100g": 2.3,
+      "portion_std_g": 50,
+      "cg_portion": 15.1,
+      "astuces": [
+        "Ne jamais manger croissant au beurre seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : 2 œufs coque + tranche pain au levain complet."
+      ],
+      "alternative_ig_bas": "2 œufs coque + tranche pain au levain complet",
+      "vague": 1
+    },
+    {
+      "slug": "confiture",
+      "nom": "Confiture classique sucrée",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 60.0,
+      "fibres_100g": 1.0,
+      "portion_std_g": 20,
+      "cg_portion": 7.8,
+      "astuces": [
+        "Éviter confiture classique sucrée seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Purée d'amandes ou compote sans sucre ajouté (IG 35)."
+      ],
+      "alternative_ig_bas": "Purée d'amandes ou compote sans sucre ajouté (IG 35)",
+      "vague": 1
+    },
+    {
+      "slug": "miel",
+      "nom": "Miel de fleurs",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 61,
+      "niveau": "moyen",
+      "glucides_100g": 81.0,
+      "fibres_100g": 0.2,
+      "portion_std_g": 15,
+      "cg_portion": 7.4,
+      "astuces": [
+        "Éviter miel de fleurs seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Purée de noisettes ou cannelle pure."
+      ],
+      "alternative_ig_bas": "Purée de noisettes ou cannelle pure",
+      "vague": 1
+    },
+    {
+      "slug": "chocolat-noir-70",
+      "nom": "Chocolat noir 70 % de cacao",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 34.0,
+      "fibres_100g": 10.5,
+      "portion_std_g": 20,
+      "cg_portion": 1.7,
+      "astuces": [
+        "Éviter chocolat noir 70 % de cacao seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Chocolat noir 85 % cacao (IG 20)."
+      ],
+      "alternative_ig_bas": "Chocolat noir 85 % cacao (IG 20)",
+      "vague": 1
+    },
+    {
+      "slug": "yaourt-nature",
+      "nom": "Yaourt nature entier",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 27,
+      "niveau": "bas",
+      "glucides_100g": 4.5,
+      "fibres_100g": 0.0,
+      "portion_std_g": 125,
+      "cg_portion": 1.5,
+      "astuces": [
+        "Vérifier l'étiquette de yaourt nature entier pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter yaourt nature entier sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Yaourt grec ou fromage blanc 0–3 % (IG 27)."
+      ],
+      "alternative_ig_bas": "Yaourt grec ou fromage blanc 0–3 % (IG 27)",
+      "vague": 1
+    },
+    {
+      "slug": "lait-d-avoine",
+      "nom": "Boisson végétale à l'avoine (sans sucre ajouté)",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 69,
+      "niveau": "moyen",
+      "glucides_100g": 6.8,
+      "fibres_100g": 0.8,
+      "portion_std_g": 250,
+      "cg_portion": 11.7,
+      "astuces": [
+        "Vérifier l'étiquette de boisson végétale à l'avoine (sans sucre ajouté) pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter boisson végétale à l'avoine (sans sucre ajouté) sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Lait d'amande ou lait de soja sans sucre (IG 25–30)."
+      ],
+      "alternative_ig_bas": "Lait d'amande ou lait de soja sans sucre (IG 25–30)",
+      "vague": 1
+    },
+    {
+      "slug": "jus-d-orange",
+      "nom": "Jus d'orange (même 100 % pur jus)",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 52,
+      "niveau": "bas",
+      "glucides_100g": 9.5,
+      "fibres_100g": 0.2,
+      "portion_std_g": 200,
+      "cg_portion": 9.9,
+      "astuces": [
+        "Vérifier l'étiquette de jus d'orange (même 100 % pur jus) pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter jus d'orange (même 100 % pur jus) sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Orange entière croquée (IG 35)."
+      ],
+      "alternative_ig_bas": "Orange entière croquée (IG 35)",
+      "vague": 1
+    },
+    {
+      "slug": "carotte-cuite",
+      "nom": "Carotte cuite",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 49,
+      "niveau": "bas",
+      "glucides_100g": 6.5,
+      "fibres_100g": 2.9,
+      "portion_std_g": 120,
+      "cg_portion": 3.8,
+      "astuces": [
+        "Démarrer le repas par carotte cuite crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur carotte cuite ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Carotte râpée crue (IG 16)."
+      ],
+      "alternative_ig_bas": "Carotte râpée crue (IG 16)",
+      "vague": 1
+    },
+    {
+      "slug": "avocat",
+      "nom": "Avocat frais",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 10,
+      "niveau": "bas",
+      "glucides_100g": 1.8,
+      "fibres_100g": 6.7,
+      "portion_std_g": 100,
+      "cg_portion": 0.2,
+      "astuces": [
+        "Démarrer le repas par avocat frais crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur avocat frais ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Aliment gras & fibres quasi nul en IG."
+      ],
+      "alternative_ig_bas": "Aliment gras & fibres quasi nul en IG",
+      "vague": 1
+    },
+    {
+      "slug": "amandes",
+      "nom": "Amandes entières nature",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 6.0,
+      "fibres_100g": 12.5,
+      "portion_std_g": 30,
+      "cg_portion": 0.3,
+      "astuces": [
+        "Éviter amandes entières nature seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Noix de Grenoble ou noisettes (IG 15)."
+      ],
+      "alternative_ig_bas": "Noix de Grenoble ou noisettes (IG 15)",
+      "vague": 1
+    },
+    {
+      "slug": "riz-complet",
+      "nom": "Riz complet (brun) cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 50,
+      "niveau": "bas",
+      "glucides_100g": 23.0,
+      "fibres_100g": 1.8,
+      "portion_std_g": 150,
+      "cg_portion": 17.2,
+      "astuces": [
+        "Cuire riz complet (brun) cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir riz complet (brun) cuit 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Riz basmati complet ou sauvage (IG 45)."
+      ],
+      "alternative_ig_bas": "Riz basmati complet ou sauvage (IG 45)",
+      "vague": 2
+    },
+    {
+      "slug": "riz-noir-venere",
+      "nom": "Riz noir vénéré cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 42,
+      "niveau": "bas",
+      "glucides_100g": 24.0,
+      "fibres_100g": 3.2,
+      "portion_std_g": 150,
+      "cg_portion": 15.1,
+      "astuces": [
+        "Cuire riz noir vénéré cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir riz noir vénéré cuit 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Riz sauvage (IG 45)."
+      ],
+      "alternative_ig_bas": "Riz sauvage (IG 45)",
+      "vague": 2
+    },
+    {
+      "slug": "riz-gluant",
+      "nom": "Riz gluant / riz à sushi cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 88,
+      "niveau": "eleve",
+      "glucides_100g": 30.0,
+      "fibres_100g": 0.3,
+      "portion_std_g": 150,
+      "cg_portion": 39.6,
+      "astuces": [
+        "Cuire riz gluant / riz à sushi cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir riz gluant / riz à sushi cuit 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Riz basmati refroidi 12 h (IG 45)."
+      ],
+      "alternative_ig_bas": "Riz basmati refroidi 12 h (IG 45)",
+      "vague": 2
+    },
+    {
+      "slug": "riz-jasmin-thai",
+      "nom": "Riz thaï / jasmin blanc cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 82,
+      "niveau": "eleve",
+      "glucides_100g": 28.5,
+      "fibres_100g": 0.4,
+      "portion_std_g": 150,
+      "cg_portion": 35.1,
+      "astuces": [
+        "Cuire riz thaï / jasmin blanc cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir riz thaï / jasmin blanc cuit 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Riz basmati classique (IG 50)."
+      ],
+      "alternative_ig_bas": "Riz basmati classique (IG 50)",
+      "vague": 2
+    },
+    {
+      "slug": "pates-blanches-trop-cuites",
+      "nom": "Pâtes blanches très cuites",
+      "categorie": "Féculents & Céréales",
+      "ig": 62,
+      "niveau": "moyen",
+      "glucides_100g": 26.0,
+      "fibres_100g": 1.4,
+      "portion_std_g": 150,
+      "cg_portion": 24.2,
+      "astuces": [
+        "Cuire pâtes blanches très cuites al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir pâtes blanches très cuites 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Pâtes complètes al dente (IG 40)."
+      ],
+      "alternative_ig_bas": "Pâtes complètes al dente (IG 40)",
+      "vague": 2
+    },
+    {
+      "slug": "spaghetti-al-dente",
+      "nom": "Spaghettis blancs al dente",
+      "categorie": "Féculents & Céréales",
+      "ig": 44,
+      "niveau": "bas",
+      "glucides_100g": 25.0,
+      "fibres_100g": 1.5,
+      "portion_std_g": 150,
+      "cg_portion": 16.5,
+      "astuces": [
+        "Cuire spaghettis blancs al dente al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer spaghettis blancs al dente à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Spaghettis complets al dente (IG 37)."
+      ],
+      "alternative_ig_bas": "Spaghettis complets al dente (IG 37)",
+      "vague": 2
+    },
+    {
+      "slug": "gnocchi",
+      "nom": "Gnocchis de pomme de terre",
+      "categorie": "Féculents & Céréales",
+      "ig": 68,
+      "niveau": "moyen",
+      "glucides_100g": 31.0,
+      "fibres_100g": 1.6,
+      "portion_std_g": 180,
+      "cg_portion": 37.9,
+      "astuces": [
+        "Cuire gnocchis de pomme de terre al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir gnocchis de pomme de terre 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Raviolis aux légumes ou pâtes complètes."
+      ],
+      "alternative_ig_bas": "Raviolis aux légumes ou pâtes complètes",
+      "vague": 2
+    },
+    {
+      "slug": "boulgour",
+      "nom": "Boulgour de blé cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 48,
+      "niveau": "bas",
+      "glucides_100g": 18.6,
+      "fibres_100g": 4.5,
+      "portion_std_g": 150,
+      "cg_portion": 13.4,
+      "astuces": [
+        "Cuire boulgour de blé cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer boulgour de blé cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Sarrasin cuit ou lentilles vertes."
+      ],
+      "alternative_ig_bas": "Sarrasin cuit ou lentilles vertes",
+      "vague": 2
+    },
+    {
+      "slug": "sarrasin",
+      "nom": "Sarrasin (kasha) cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 40,
+      "niveau": "bas",
+      "glucides_100g": 20.0,
+      "fibres_100g": 2.7,
+      "portion_std_g": 150,
+      "cg_portion": 12.0,
+      "astuces": [
+        "Cuire sarrasin (kasha) cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer sarrasin (kasha) cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Graines de quinoa ou orge perlé (IG 28)."
+      ],
+      "alternative_ig_bas": "Graines de quinoa ou orge perlé (IG 28)",
+      "vague": 2
+    },
+    {
+      "slug": "orge-perle",
+      "nom": "Orge perlé cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 28,
+      "niveau": "bas",
+      "glucides_100g": 28.2,
+      "fibres_100g": 3.8,
+      "portion_std_g": 150,
+      "cg_portion": 11.8,
+      "astuces": [
+        "Cuire orge perlé cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer orge perlé cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Épeautre complet ou lentilles."
+      ],
+      "alternative_ig_bas": "Épeautre complet ou lentilles",
+      "vague": 2
+    },
+    {
+      "slug": "polenta",
+      "nom": "Polenta (semoule de maïs cuite)",
+      "categorie": "Féculents & Céréales",
+      "ig": 70,
+      "niveau": "eleve",
+      "glucides_100g": 16.5,
+      "fibres_100g": 1.0,
+      "portion_std_g": 180,
+      "cg_portion": 20.8,
+      "astuces": [
+        "Cuire polenta (semoule de maïs cuite) al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir polenta (semoule de maïs cuite) 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Purée de lentilles corail ou sarrasin."
+      ],
+      "alternative_ig_bas": "Purée de lentilles corail ou sarrasin",
+      "vague": 2
+    },
+    {
+      "slug": "mais-doux",
+      "nom": "Maïs doux en grains cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 54,
+      "niveau": "bas",
+      "glucides_100g": 19.0,
+      "fibres_100g": 2.4,
+      "portion_std_g": 120,
+      "cg_portion": 12.3,
+      "astuces": [
+        "Cuire maïs doux en grains cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer maïs doux en grains cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Pois chiches ou petits pois frais (IG 35)."
+      ],
+      "alternative_ig_bas": "Pois chiches ou petits pois frais (IG 35)",
+      "vague": 2
+    },
+    {
+      "slug": "pomme-de-terre-frites",
+      "nom": "Frites de pomme de terre",
+      "categorie": "Féculents & Céréales",
+      "ig": 75,
+      "niveau": "eleve",
+      "glucides_100g": 36.0,
+      "fibres_100g": 3.2,
+      "portion_std_g": 130,
+      "cg_portion": 35.1,
+      "astuces": [
+        "Cuire frites de pomme de terre al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir frites de pomme de terre 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Frites de patate douce ou céleri au four."
+      ],
+      "alternative_ig_bas": "Frites de patate douce ou céleri au four",
+      "vague": 2
+    },
+    {
+      "slug": "pomme-de-terre-au-four",
+      "nom": "Pomme de terre cuite au four",
+      "categorie": "Féculents & Céréales",
+      "ig": 85,
+      "niveau": "eleve",
+      "glucides_100g": 21.0,
+      "fibres_100g": 2.2,
+      "portion_std_g": 180,
+      "cg_portion": 32.1,
+      "astuces": [
+        "Cuire pomme de terre cuite au four al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir pomme de terre cuite au four 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Patate douce rôtie entière (IG 50)."
+      ],
+      "alternative_ig_bas": "Patate douce rôtie entière (IG 50)",
+      "vague": 2
+    },
+    {
+      "slug": "chips-pomme-de-terre",
+      "nom": "Chips de pomme de terre",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 56,
+      "niveau": "moyen",
+      "glucides_100g": 51.0,
+      "fibres_100g": 4.4,
+      "portion_std_g": 30,
+      "cg_portion": 8.6,
+      "astuces": [
+        "Éviter chips de pomme de terre seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Poignée d'amandes grillées (IG 15) ou olives."
+      ],
+      "alternative_ig_bas": "Poignée d'amandes grillées (IG 15) ou olives",
+      "vague": 2
+    },
+    {
+      "slug": "pain-de-mie-blanc",
+      "nom": "Pain de mie blanc",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 75,
+      "niveau": "eleve",
+      "glucides_100g": 49.0,
+      "fibres_100g": 2.5,
+      "portion_std_g": 50,
+      "cg_portion": 18.4,
+      "astuces": [
+        "Ne jamais manger pain de mie blanc seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain intégral au levain ou seigle noir."
+      ],
+      "alternative_ig_bas": "Pain intégral au levain ou seigle noir",
+      "vague": 2
+    },
+    {
+      "slug": "pain-de-mie-complet",
+      "nom": "Pain de mie complet",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 69,
+      "niveau": "moyen",
+      "glucides_100g": 44.0,
+      "fibres_100g": 5.5,
+      "portion_std_g": 50,
+      "cg_portion": 15.2,
+      "astuces": [
+        "Ne jamais manger pain de mie complet seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain de mie intégral aux graines sans sucre."
+      ],
+      "alternative_ig_bas": "Pain de mie intégral aux graines sans sucre",
+      "vague": 2
+    },
+    {
+      "slug": "pain-seigle-integral",
+      "nom": "Pain de seigle intégral (Pumpernickel)",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 45,
+      "niveau": "bas",
+      "glucides_100g": 41.0,
+      "fibres_100g": 7.5,
+      "portion_std_g": 60,
+      "cg_portion": 11.1,
+      "astuces": [
+        "Ne jamais manger pain de seigle intégral (pumpernickel) seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain aux graines Wasa Fibres (IG 35)."
+      ],
+      "alternative_ig_bas": "Pain aux graines Wasa Fibres (IG 35)",
+      "vague": 2
+    },
+    {
+      "slug": "pain-aux-cereales",
+      "nom": "Pain aux céréales et graines (boulanger)",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 52,
+      "niveau": "bas",
+      "glucides_100g": 44.0,
+      "fibres_100g": 5.8,
+      "portion_std_g": 60,
+      "cg_portion": 13.7,
+      "astuces": [
+        "Ne jamais manger pain aux céréales et graines (boulanger) seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain petit épeautre intégral au levain (IG 45)."
+      ],
+      "alternative_ig_bas": "Pain petit épeautre intégral au levain (IG 45)",
+      "vague": 2
+    },
+    {
+      "slug": "pain-sans-gluten",
+      "nom": "Pain sans gluten du commerce (farine riz/maïs)",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 80,
+      "niveau": "eleve",
+      "glucides_100g": 48.0,
+      "fibres_100g": 2.5,
+      "portion_std_g": 60,
+      "cg_portion": 23.0,
+      "astuces": [
+        "Ne jamais manger pain sans gluten du commerce (farine riz/maïs) seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain maison au sarrasin et psyllium (IG 40)."
+      ],
+      "alternative_ig_bas": "Pain maison au sarrasin et psyllium (IG 40)",
+      "vague": 2
+    },
+    {
+      "slug": "brioche",
+      "nom": "Brioche tranchée",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 70,
+      "niveau": "eleve",
+      "glucides_100g": 52.0,
+      "fibres_100g": 2.0,
+      "portion_std_g": 50,
+      "cg_portion": 18.2,
+      "astuces": [
+        "Ne jamais manger brioche tranchée seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain au levain + beurre + fromage frais."
+      ],
+      "alternative_ig_bas": "Pain au levain + beurre + fromage frais",
+      "vague": 2
+    },
+    {
+      "slug": "pain-au-chocolat",
+      "nom": "Pain au chocolat (chocolatine)",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 44.0,
+      "fibres_100g": 2.5,
+      "portion_std_g": 60,
+      "cg_portion": 17.2,
+      "astuces": [
+        "Ne jamais manger pain au chocolat (chocolatine) seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Yaourt grec + carré chocolat 85 % + amandes."
+      ],
+      "alternative_ig_bas": "Yaourt grec + carré chocolat 85 % + amandes",
+      "vague": 2
+    },
+    {
+      "slug": "biscottes-blanches",
+      "nom": "Biscottes blanches",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 74,
+      "niveau": "eleve",
+      "glucides_100g": 72.0,
+      "fibres_100g": 3.5,
+      "portion_std_g": 30,
+      "cg_portion": 16.0,
+      "astuces": [
+        "Ne jamais manger biscottes blanches seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Tartines craquantes Wasa Fibres (IG 35)."
+      ],
+      "alternative_ig_bas": "Tartines craquantes Wasa Fibres (IG 35)",
+      "vague": 2
+    },
+    {
+      "slug": "galettes-de-riz",
+      "nom": "Galettes de riz soufflé",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 85,
+      "niveau": "eleve",
+      "glucides_100g": 81.0,
+      "fibres_100g": 2.0,
+      "portion_std_g": 20,
+      "cg_portion": 13.8,
+      "astuces": [
+        "Éviter galettes de riz soufflé seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Pain des fleurs au sarrasin ou noix."
+      ],
+      "alternative_ig_bas": "Pain des fleurs au sarrasin ou noix",
+      "vague": 2
+    },
+    {
+      "slug": "wasa-fibres",
+      "nom": "Tartines seigle riches en fibres (Wasa Fibres)",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 54.0,
+      "fibres_100g": 20.0,
+      "portion_std_g": 30,
+      "cg_portion": 5.7,
+      "astuces": [
+        "Ne jamais manger tartines seigle riches en fibres (wasa fibres) seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Déjà une base pain à IG bas de référence."
+      ],
+      "alternative_ig_bas": "Déjà une base pain à IG bas de référence",
+      "vague": 2
+    },
+    {
+      "slug": "cracotte",
+      "nom": "Tartines croustillantes blanches",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 76,
+      "niveau": "eleve",
+      "glucides_100g": 76.0,
+      "fibres_100g": 2.5,
+      "portion_std_g": 25,
+      "cg_portion": 14.4,
+      "astuces": [
+        "Éviter tartines croustillantes blanches seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Crackers aux graines de lin et sarrasin."
+      ],
+      "alternative_ig_bas": "Crackers aux graines de lin et sarrasin",
+      "vague": 2
+    },
+    {
+      "slug": "corn-flakes",
+      "nom": "Pétales de maïs (Corn Flakes)",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 81,
+      "niveau": "eleve",
+      "glucides_100g": 84.0,
+      "fibres_100g": 3.0,
+      "portion_std_g": 40,
+      "cg_portion": 27.2,
+      "astuces": [
+        "Éviter pétales de maïs (corn flakes) seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Flocons d'avoine crus ou muesli sans sucre."
+      ],
+      "alternative_ig_bas": "Flocons d'avoine crus ou muesli sans sucre",
+      "vague": 2
+    },
+    {
+      "slug": "muesli-croustillant-sucre",
+      "nom": "Muesli croustillant sucré (granola du commerce)",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 68,
+      "niveau": "moyen",
+      "glucides_100g": 63.0,
+      "fibres_100g": 6.0,
+      "portion_std_g": 45,
+      "cg_portion": 19.3,
+      "astuces": [
+        "Éviter muesli croustillant sucré (granola du commerce) seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Muesli floconneux nature sans sucre ajouté (IG 45)."
+      ],
+      "alternative_ig_bas": "Muesli floconneux nature sans sucre ajouté (IG 45)",
+      "vague": 2
+    },
+    {
+      "slug": "muesli-sans-sucre",
+      "nom": "Muesli traditionnel sans sucre ajouté",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 48,
+      "niveau": "bas",
+      "glucides_100g": 56.0,
+      "fibres_100g": 9.0,
+      "portion_std_g": 45,
+      "cg_portion": 12.1,
+      "astuces": [
+        "Éviter muesli traditionnel sans sucre ajouté seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Porridge flocons d'avoine + graines de chia."
+      ],
+      "alternative_ig_bas": "Porridge flocons d'avoine + graines de chia",
+      "vague": 2
+    },
+    {
+      "slug": "son-d-avoine",
+      "nom": "Son d'avoine",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 48.0,
+      "fibres_100g": 15.4,
+      "portion_std_g": 30,
+      "cg_portion": 2.2,
+      "astuces": [
+        "Éviter son d'avoine seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Fibres solubles idéales à saupoudrer partout."
+      ],
+      "alternative_ig_bas": "Fibres solubles idéales à saupoudrer partout",
+      "vague": 2
+    },
+    {
+      "slug": "banane-verte",
+      "nom": "Banane peu mûre (jaune-vert)",
+      "categorie": "Fruits",
+      "ig": 42,
+      "niveau": "bas",
+      "glucides_100g": 18.0,
+      "fibres_100g": 3.1,
+      "portion_std_g": 120,
+      "cg_portion": 9.1,
+      "astuces": [
+        "Manger banane peu mûre (jaune-vert) entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer banane peu mûre (jaune-vert) en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Banane ferme ou pomme entière."
+      ],
+      "alternative_ig_bas": "Banane ferme ou pomme entière",
+      "vague": 3
+    },
+    {
+      "slug": "poire",
+      "nom": "Poire fraîche (avec peau)",
+      "categorie": "Fruits",
+      "ig": 38,
+      "niveau": "bas",
+      "glucides_100g": 12.0,
+      "fibres_100g": 3.1,
+      "portion_std_g": 150,
+      "cg_portion": 6.8,
+      "astuces": [
+        "Manger poire fraîche (avec peau) entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer poire fraîche (avec peau) en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Framboises ou myrtilles (IG 25)."
+      ],
+      "alternative_ig_bas": "Framboises ou myrtilles (IG 25)",
+      "vague": 3
+    },
+    {
+      "slug": "orange-entiere",
+      "nom": "Orange entière (non pressée)",
+      "categorie": "Fruits",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 8.6,
+      "fibres_100g": 2.4,
+      "portion_std_g": 150,
+      "cg_portion": 4.5,
+      "astuces": [
+        "Manger orange entière (non pressée) entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer orange entière (non pressée) en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Clémentines ou pamplemousse (IG 25–30)."
+      ],
+      "alternative_ig_bas": "Clémentines ou pamplemousse (IG 25–30)",
+      "vague": 3
+    },
+    {
+      "slug": "clementine",
+      "nom": "Clémentine / Mandarine",
+      "categorie": "Fruits",
+      "ig": 30,
+      "niveau": "bas",
+      "glucides_100g": 9.2,
+      "fibres_100g": 1.8,
+      "portion_std_g": 120,
+      "cg_portion": 3.3,
+      "astuces": [
+        "Manger clémentine / mandarine entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer clémentine / mandarine en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Pamplemousse frais (IG 25)."
+      ],
+      "alternative_ig_bas": "Pamplemousse frais (IG 25)",
+      "vague": 3
+    },
+    {
+      "slug": "pamplemousse",
+      "nom": "Pamplemousse frais",
+      "categorie": "Fruits",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 6.8,
+      "fibres_100g": 1.4,
+      "portion_std_g": 150,
+      "cg_portion": 2.5,
+      "astuces": [
+        "Manger pamplemousse frais entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer pamplemousse frais en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Orange entière ou baies rouges."
+      ],
+      "alternative_ig_bas": "Orange entière ou baies rouges",
+      "vague": 3
+    },
+    {
+      "slug": "fraises",
+      "nom": "Fraises fraîches",
+      "categorie": "Fruits",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 6.0,
+      "fibres_100g": 2.0,
+      "portion_std_g": 150,
+      "cg_portion": 2.2,
+      "astuces": [
+        "Manger fraises fraîches entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer fraises fraîches en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Framboises ou mûres (IG 25)."
+      ],
+      "alternative_ig_bas": "Framboises ou mûres (IG 25)",
+      "vague": 3
+    },
+    {
+      "slug": "framboises",
+      "nom": "Framboises fraîches",
+      "categorie": "Fruits",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 5.4,
+      "fibres_100g": 6.5,
+      "portion_std_g": 125,
+      "cg_portion": 1.7,
+      "astuces": [
+        "Manger framboises fraîches entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer framboises fraîches en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Très riches en fibres, pic glycémique minimal."
+      ],
+      "alternative_ig_bas": "Très riches en fibres, pic glycémique minimal",
+      "vague": 3
+    },
+    {
+      "slug": "myrtilles",
+      "nom": "Myrtilles fraîches",
+      "categorie": "Fruits",
+      "ig": 40,
+      "niveau": "bas",
+      "glucides_100g": 10.5,
+      "fibres_100g": 2.4,
+      "portion_std_g": 125,
+      "cg_portion": 5.2,
+      "astuces": [
+        "Manger myrtilles fraîches entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer myrtilles fraîches en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Framboises ou groseilles (IG 25)."
+      ],
+      "alternative_ig_bas": "Framboises ou groseilles (IG 25)",
+      "vague": 3
+    },
+    {
+      "slug": "cerises",
+      "nom": "Cerises fraîches",
+      "categorie": "Fruits",
+      "ig": 22,
+      "niveau": "bas",
+      "glucides_100g": 12.5,
+      "fibres_100g": 2.1,
+      "portion_std_g": 125,
+      "cg_portion": 3.4,
+      "astuces": [
+        "Manger cerises fraîches entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer cerises fraîches en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Fraises ou pêches (IG 25–35)."
+      ],
+      "alternative_ig_bas": "Fraises ou pêches (IG 25–35)",
+      "vague": 3
+    },
+    {
+      "slug": "peche",
+      "nom": "Pêche ou Nectarine fraîche",
+      "categorie": "Fruits",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 9.5,
+      "fibres_100g": 1.9,
+      "portion_std_g": 140,
+      "cg_portion": 4.7,
+      "astuces": [
+        "Manger pêche ou nectarine fraîche entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer pêche ou nectarine fraîche en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Abricots frais (IG 34)."
+      ],
+      "alternative_ig_bas": "Abricots frais (IG 34)",
+      "vague": 3
+    },
+    {
+      "slug": "abricot-frais",
+      "nom": "Abricots frais",
+      "categorie": "Fruits",
+      "ig": 34,
+      "niveau": "bas",
+      "glucides_100g": 9.0,
+      "fibres_100g": 2.0,
+      "portion_std_g": 120,
+      "cg_portion": 3.7,
+      "astuces": [
+        "Manger abricots frais entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer abricots frais en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Prunes ou cerises."
+      ],
+      "alternative_ig_bas": "Prunes ou cerises",
+      "vague": 3
+    },
+    {
+      "slug": "abricots-secs",
+      "nom": "Abricots secs",
+      "categorie": "Fruits",
+      "ig": 32,
+      "niveau": "bas",
+      "glucides_100g": 53.0,
+      "fibres_100g": 7.3,
+      "portion_std_g": 30,
+      "cg_portion": 5.1,
+      "astuces": [
+        "Préférer le fruit entier frais avec sa peau et ses fibres plutôt qu'une forme concentrée ou liquide comme abricots secs.",
+        "Prendre abricots secs uniquement en dessert après un repas complet contenant fibres et protéines, jamais à jeun à 10 h ou 16 h.",
+        "Associer à une poignée d'oléagineux (amandes, noix) ou basculer sur : Accompagner de 15 g de noix ou amandes."
+      ],
+      "alternative_ig_bas": "Accompagner de 15 g de noix ou amandes",
+      "vague": 3
+    },
+    {
+      "slug": "kiwi",
+      "nom": "Kiwi frais",
+      "categorie": "Fruits",
+      "ig": 50,
+      "niveau": "bas",
+      "glucides_100g": 11.0,
+      "fibres_100g": 3.0,
+      "portion_std_g": 120,
+      "cg_portion": 6.6,
+      "astuces": [
+        "Manger kiwi frais entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer kiwi frais en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Baies rouges ou agrumes entiers."
+      ],
+      "alternative_ig_bas": "Baies rouges ou agrumes entiers",
+      "vague": 3
+    },
+    {
+      "slug": "mangue",
+      "nom": "Mangue fraîche",
+      "categorie": "Fruits",
+      "ig": 51,
+      "niveau": "bas",
+      "glucides_100g": 13.5,
+      "fibres_100g": 1.6,
+      "portion_std_g": 140,
+      "cg_portion": 9.6,
+      "astuces": [
+        "Manger mangue fraîche entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer mangue fraîche en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Papaye (IG 56) ou pêches fraîches (IG 35)."
+      ],
+      "alternative_ig_bas": "Papaye (IG 56) ou pêches fraîches (IG 35)",
+      "vague": 3
+    },
+    {
+      "slug": "ananas",
+      "nom": "Ananas frais",
+      "categorie": "Fruits",
+      "ig": 59,
+      "niveau": "moyen",
+      "glucides_100g": 11.8,
+      "fibres_100g": 1.4,
+      "portion_std_g": 140,
+      "cg_portion": 9.7,
+      "astuces": [
+        "Manger ananas frais entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer ananas frais en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Kiwi (IG 50) ou fraises (IG 25)."
+      ],
+      "alternative_ig_bas": "Kiwi (IG 50) ou fraises (IG 25)",
+      "vague": 3
+    },
+    {
+      "slug": "melon",
+      "nom": "Melon charentais",
+      "categorie": "Fruits",
+      "ig": 60,
+      "niveau": "moyen",
+      "glucides_100g": 8.0,
+      "fibres_100g": 0.9,
+      "portion_std_g": 180,
+      "cg_portion": 8.6,
+      "astuces": [
+        "Manger melon charentais entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer melon charentais en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Fraises (IG 25) ou pêches (IG 35)."
+      ],
+      "alternative_ig_bas": "Fraises (IG 25) ou pêches (IG 35)",
+      "vague": 3
+    },
+    {
+      "slug": "figue-fraiche",
+      "nom": "Figue fraîche",
+      "categorie": "Fruits",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 13.5,
+      "fibres_100g": 2.9,
+      "portion_std_g": 100,
+      "cg_portion": 4.7,
+      "astuces": [
+        "Manger figue fraîche entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer figue fraîche en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Prune fraîche ou abricot."
+      ],
+      "alternative_ig_bas": "Prune fraîche ou abricot",
+      "vague": 3
+    },
+    {
+      "slug": "figues-seches",
+      "nom": "Figues sèches",
+      "categorie": "Fruits",
+      "ig": 61,
+      "niveau": "moyen",
+      "glucides_100g": 54.0,
+      "fibres_100g": 9.8,
+      "portion_std_g": 30,
+      "cg_portion": 9.9,
+      "astuces": [
+        "Manger figues sèches entier (avec la peau lavée si comestible) et non mixé en jus ou smoothie afin de garder intacte la matrice de fibres.",
+        "Consommer figues sèches en fin de repas ou avec 15 g d'amandes ou de yaourt nature pour freiner la vidange gastrique.",
+        "Choisir un fruit pas trop mûr (plus ferme, moins de sucres libres) ou alterner avec : Abricots secs (IG 32) + noix."
+      ],
+      "alternative_ig_bas": "Abricots secs (IG 32) + noix",
+      "vague": 3
+    },
+    {
+      "slug": "pruneaux",
+      "nom": "Pruneaux secs",
+      "categorie": "Fruits",
+      "ig": 29,
+      "niveau": "bas",
+      "glucides_100g": 44.0,
+      "fibres_100g": 7.1,
+      "portion_std_g": 30,
+      "cg_portion": 3.8,
+      "astuces": [
+        "Préférer le fruit entier frais avec sa peau et ses fibres plutôt qu'une forme concentrée ou liquide comme pruneaux secs.",
+        "Prendre pruneaux secs uniquement en dessert après un repas complet contenant fibres et protéines, jamais à jeun à 10 h ou 16 h.",
+        "Associer à une poignée d'oléagineux (amandes, noix) ou basculer sur : Abricots secs (IG 32)."
+      ],
+      "alternative_ig_bas": "Abricots secs (IG 32)",
+      "vague": 3
+    },
+    {
+      "slug": "raisins-secs",
+      "nom": "Raisins secs",
+      "categorie": "Fruits",
+      "ig": 64,
+      "niveau": "moyen",
+      "glucides_100g": 71.0,
+      "fibres_100g": 3.7,
+      "portion_std_g": 25,
+      "cg_portion": 11.4,
+      "astuces": [
+        "Préférer le fruit entier frais avec sa peau et ses fibres plutôt qu'une forme concentrée ou liquide comme raisins secs.",
+        "Prendre raisins secs uniquement en dessert après un repas complet contenant fibres et protéines, jamais à jeun à 10 h ou 16 h.",
+        "Associer à une poignée d'oléagineux (amandes, noix) ou basculer sur : Myrtilles fraîches ou amandes."
+      ],
+      "alternative_ig_bas": "Myrtilles fraîches ou amandes",
+      "vague": 3
+    },
+    {
+      "slug": "compote-sans-sucre",
+      "nom": "Compote de pomme sans sucre ajouté",
+      "categorie": "Fruits",
+      "ig": 38,
+      "niveau": "bas",
+      "glucides_100g": 12.0,
+      "fibres_100g": 1.5,
+      "portion_std_g": 100,
+      "cg_portion": 4.6,
+      "astuces": [
+        "Préférer le fruit entier frais avec sa peau et ses fibres plutôt qu'une forme concentrée ou liquide comme compote de pomme sans sucre ajouté.",
+        "Prendre compote de pomme sans sucre ajouté uniquement en dessert après un repas complet contenant fibres et protéines, jamais à jeun à 10 h ou 16 h.",
+        "Associer à une poignée d'oléagineux (amandes, noix) ou basculer sur : Pomme entière croquée (plus rassasiante)."
+      ],
+      "alternative_ig_bas": "Pomme entière croquée (plus rassasiante)",
+      "vague": 3
+    },
+    {
+      "slug": "lentilles-corail",
+      "nom": "Lentilles corail cuites",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 26,
+      "niveau": "bas",
+      "glucides_100g": 17.5,
+      "fibres_100g": 5.2,
+      "portion_std_g": 150,
+      "cg_portion": 6.8,
+      "astuces": [
+        "Démarrer le repas par lentilles corail cuites crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur lentilles corail cuites ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Déjà un aliment IG très bas."
+      ],
+      "alternative_ig_bas": "Déjà un aliment IG très bas",
+      "vague": 3
+    },
+    {
+      "slug": "haricots-rouges",
+      "nom": "Haricots rouges cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 24,
+      "niveau": "bas",
+      "glucides_100g": 15.0,
+      "fibres_100g": 6.8,
+      "portion_std_g": 150,
+      "cg_portion": 5.4,
+      "astuces": [
+        "Démarrer le repas par haricots rouges cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur haricots rouges cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Lentilles vertes ou pois cassés."
+      ],
+      "alternative_ig_bas": "Lentilles vertes ou pois cassés",
+      "vague": 3
+    },
+    {
+      "slug": "haricots-blancs",
+      "nom": "Haricots blancs cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 31,
+      "niveau": "bas",
+      "glucides_100g": 16.0,
+      "fibres_100g": 6.3,
+      "portion_std_g": 150,
+      "cg_portion": 7.4,
+      "astuces": [
+        "Démarrer le repas par haricots blancs cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur haricots blancs cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Flageolets ou haricots rouges."
+      ],
+      "alternative_ig_bas": "Flageolets ou haricots rouges",
+      "vague": 3
+    },
+    {
+      "slug": "pois-casses",
+      "nom": "Pois cassés cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 15.5,
+      "fibres_100g": 6.5,
+      "portion_std_g": 150,
+      "cg_portion": 5.8,
+      "astuces": [
+        "Démarrer le repas par pois cassés cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur pois cassés cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Lentilles vertes du Puy."
+      ],
+      "alternative_ig_bas": "Lentilles vertes du Puy",
+      "vague": 3
+    },
+    {
+      "slug": "feves",
+      "nom": "Fèves fraîches ou surgelées cuites",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 40,
+      "niveau": "bas",
+      "glucides_100g": 10.5,
+      "fibres_100g": 5.4,
+      "portion_std_g": 150,
+      "cg_portion": 6.3,
+      "astuces": [
+        "Démarrer le repas par fèves fraîches ou surgelées cuites crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur fèves fraîches ou surgelées cuites ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Petits pois ou lentilles."
+      ],
+      "alternative_ig_bas": "Petits pois ou lentilles",
+      "vague": 3
+    },
+    {
+      "slug": "edamame",
+      "nom": "Edamame (fèves de soja vertes)",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 18,
+      "niveau": "bas",
+      "glucides_100g": 4.5,
+      "fibres_100g": 5.2,
+      "portion_std_g": 120,
+      "cg_portion": 1.0,
+      "astuces": [
+        "Démarrer le repas par edamame (fèves de soja vertes) crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur edamame (fèves de soja vertes) ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Protéines + fibres quasi nulles en IG."
+      ],
+      "alternative_ig_bas": "Protéines + fibres quasi nulles en IG",
+      "vague": 3
+    },
+    {
+      "slug": "houmous",
+      "nom": "Houmous de pois chiches",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 11.0,
+      "fibres_100g": 5.0,
+      "portion_std_g": 60,
+      "cg_portion": 1.6,
+      "astuces": [
+        "Démarrer le repas par houmous de pois chiches crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur houmous de pois chiches ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Tartinade idéale à associer aux bâtonnets de légumes."
+      ],
+      "alternative_ig_bas": "Tartinade idéale à associer aux bâtonnets de légumes",
+      "vague": 3
+    },
+    {
+      "slug": "petits-pois",
+      "nom": "Petits pois cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 48,
+      "niveau": "bas",
+      "glucides_100g": 10.0,
+      "fibres_100g": 5.5,
+      "portion_std_g": 150,
+      "cg_portion": 7.2,
+      "astuces": [
+        "Démarrer le repas par petits pois cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur petits pois cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Haricots verts ou brocolis (IG 15)."
+      ],
+      "alternative_ig_bas": "Haricots verts ou brocolis (IG 15)",
+      "vague": 3
+    },
+    {
+      "slug": "courge-butternut",
+      "nom": "Courge butternut rôtie",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 51,
+      "niveau": "bas",
+      "glucides_100g": 8.5,
+      "fibres_100g": 2.0,
+      "portion_std_g": 150,
+      "cg_portion": 6.5,
+      "astuces": [
+        "Démarrer le repas par courge butternut rôtie crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur courge butternut rôtie ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Potimarron rôti ou chou-fleur."
+      ],
+      "alternative_ig_bas": "Potimarron rôti ou chou-fleur",
+      "vague": 3
+    },
+    {
+      "slug": "potimarron",
+      "nom": "Potimarron cuit",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 60,
+      "niveau": "moyen",
+      "glucides_100g": 7.5,
+      "fibres_100g": 2.2,
+      "portion_std_g": 150,
+      "cg_portion": 6.8,
+      "astuces": [
+        "Cuire potimarron cuit à la vapeur ferme plutôt qu'en purée ou en soupe très mixée afin de préserver les fibres mécaniques.",
+        "Manger une crudité vinaigrée en entrée avant potimarron cuit réduit la vitesse d'absorption du glucose.",
+        "Associer avec une matière grasse de qualité (huile d'olive, colza) ou compléter avec : Courgettes, brocolis ou haricots verts (IG 15)."
+      ],
+      "alternative_ig_bas": "Courgettes, brocolis ou haricots verts (IG 15)",
+      "vague": 4
+    },
+    {
+      "slug": "betterave-cuite",
+      "nom": "Betterave rouge cuite",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 64,
+      "niveau": "moyen",
+      "glucides_100g": 8.5,
+      "fibres_100g": 2.5,
+      "portion_std_g": 100,
+      "cg_portion": 5.4,
+      "astuces": [
+        "Cuire betterave rouge cuite à la vapeur ferme plutôt qu'en purée ou en soupe très mixée afin de préserver les fibres mécaniques.",
+        "Manger une crudité vinaigrée en entrée avant betterave rouge cuite réduit la vitesse d'absorption du glucose.",
+        "Associer avec une matière grasse de qualité (huile d'olive, colza) ou compléter avec : Betterave crue râpée (IG 30)."
+      ],
+      "alternative_ig_bas": "Betterave crue râpée (IG 30)",
+      "vague": 4
+    },
+    {
+      "slug": "panais",
+      "nom": "Panais cuit",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 52,
+      "niveau": "bas",
+      "glucides_100g": 12.0,
+      "fibres_100g": 4.5,
+      "portion_std_g": 150,
+      "cg_portion": 9.4,
+      "astuces": [
+        "Démarrer le repas par panais cuit crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur panais cuit ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Céleri-rave (IG 35) ou navet."
+      ],
+      "alternative_ig_bas": "Céleri-rave (IG 35) ou navet",
+      "vague": 4
+    },
+    {
+      "slug": "celeri-rave-cuit",
+      "nom": "Céleri-rave cuit",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 5.0,
+      "fibres_100g": 3.8,
+      "portion_std_g": 150,
+      "cg_portion": 2.6,
+      "astuces": [
+        "Démarrer le repas par céleri-rave cuit crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur céleri-rave cuit ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Céleri-rave râpé cru en rémoulade (IG 15)."
+      ],
+      "alternative_ig_bas": "Céleri-rave râpé cru en rémoulade (IG 15)",
+      "vague": 4
+    },
+    {
+      "slug": "brocoli",
+      "nom": "Brocoli vapeur",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 2.4,
+      "fibres_100g": 3.3,
+      "portion_std_g": 180,
+      "cg_portion": 0.6,
+      "astuces": [
+        "Démarrer le repas par brocoli vapeur crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur brocoli vapeur ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Chou-fleur ou courgettes (IG 15)."
+      ],
+      "alternative_ig_bas": "Chou-fleur ou courgettes (IG 15)",
+      "vague": 4
+    },
+    {
+      "slug": "courgette",
+      "nom": "Courgette cuite",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 2.6,
+      "fibres_100g": 1.1,
+      "portion_std_g": 180,
+      "cg_portion": 0.7,
+      "astuces": [
+        "Démarrer le repas par courgette cuite crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur courgette cuite ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Haricots verts ou aubergine."
+      ],
+      "alternative_ig_bas": "Haricots verts ou aubergine",
+      "vague": 4
+    },
+    {
+      "slug": "haricots-verts",
+      "nom": "Haricots verts cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 3.5,
+      "fibres_100g": 3.4,
+      "portion_std_g": 180,
+      "cg_portion": 0.9,
+      "astuces": [
+        "Démarrer le repas par haricots verts cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur haricots verts cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Poireaux ou épinards."
+      ],
+      "alternative_ig_bas": "Poireaux ou épinards",
+      "vague": 4
+    },
+    {
+      "slug": "epinards",
+      "nom": "Épinards frais ou cuits",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 1.4,
+      "fibres_100g": 2.6,
+      "portion_std_g": 180,
+      "cg_portion": 0.4,
+      "astuces": [
+        "Démarrer le repas par épinards frais ou cuits crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur épinards frais ou cuits ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Légumes-feuilles à volonté en début de repas."
+      ],
+      "alternative_ig_bas": "Légumes-feuilles à volonté en début de repas",
+      "vague": 4
+    },
+    {
+      "slug": "tomate",
+      "nom": "Tomate fraîche",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 2.8,
+      "fibres_100g": 1.2,
+      "portion_std_g": 150,
+      "cg_portion": 0.6,
+      "astuces": [
+        "Démarrer le repas par tomate fraîche crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur tomate fraîche ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Concombre ou poivron."
+      ],
+      "alternative_ig_bas": "Concombre ou poivron",
+      "vague": 4
+    },
+    {
+      "slug": "chou-fleur",
+      "nom": "Chou-fleur cuit ou en semoule",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 2.5,
+      "fibres_100g": 2.4,
+      "portion_std_g": 180,
+      "cg_portion": 0.7,
+      "astuces": [
+        "Démarrer le repas par chou-fleur cuit ou en semoule crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur chou-fleur cuit ou en semoule ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Alternative zéro pic à la purée ou au riz."
+      ],
+      "alternative_ig_bas": "Alternative zéro pic à la purée ou au riz",
+      "vague": 4
+    },
+    {
+      "slug": "oignon",
+      "nom": "Oignon cuit",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 6.2,
+      "fibres_100g": 1.7,
+      "portion_std_g": 70,
+      "cg_portion": 0.7,
+      "astuces": [
+        "Démarrer le repas par oignon cuit crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur oignon cuit ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Échalote ou ail."
+      ],
+      "alternative_ig_bas": "Échalote ou ail",
+      "vague": 4
+    },
+    {
+      "slug": "champignons",
+      "nom": "Champignons de Paris",
+      "categorie": "Légumes & Légumineuses",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 1.2,
+      "fibres_100g": 1.8,
+      "portion_std_g": 150,
+      "cg_portion": 0.3,
+      "astuces": [
+        "Démarrer le repas par champignons de paris crée un tapis de fibres dans l'intestin qui amortit la courbe glycémique des féculents suivants.",
+        "Éviter les sauces sucrées industrielles sur champignons de paris ; préférer une vinaigrette citron ou vinaigre de cidre.",
+        "Garder une cuisson croquante ou associer en complément avec : Impact glycémique quasi nul."
+      ],
+      "alternative_ig_bas": "Impact glycémique quasi nul",
+      "vague": 4
+    },
+    {
+      "slug": "lait-entier",
+      "nom": "Lait de vache entier",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 27,
+      "niveau": "bas",
+      "glucides_100g": 4.7,
+      "fibres_100g": 0.0,
+      "portion_std_g": 250,
+      "cg_portion": 3.2,
+      "astuces": [
+        "Vérifier l'étiquette de lait de vache entier pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter lait de vache entier sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Lait de soja sans sucre (IG 25)."
+      ],
+      "alternative_ig_bas": "Lait de soja sans sucre (IG 25)",
+      "vague": 4
+    },
+    {
+      "slug": "lait-demi-ecreme",
+      "nom": "Lait de vache demi-écrémé",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 32,
+      "niveau": "bas",
+      "glucides_100g": 4.8,
+      "fibres_100g": 0.0,
+      "portion_std_g": 250,
+      "cg_portion": 3.8,
+      "astuces": [
+        "Vérifier l'étiquette de lait de vache demi-écrémé pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter lait de vache demi-écrémé sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Lait entier ou lait d'amande sans sucre."
+      ],
+      "alternative_ig_bas": "Lait entier ou lait d'amande sans sucre",
+      "vague": 4
+    },
+    {
+      "slug": "lait-soja-nature",
+      "nom": "Boisson au soja sans sucre ajouté",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 1.5,
+      "fibres_100g": 0.6,
+      "portion_std_g": 250,
+      "cg_portion": 0.9,
+      "astuces": [
+        "Vérifier l'étiquette de boisson au soja sans sucre ajouté pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter boisson au soja sans sucre ajouté sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Option végétale la plus pauvre en glucides."
+      ],
+      "alternative_ig_bas": "Option végétale la plus pauvre en glucides",
+      "vague": 4
+    },
+    {
+      "slug": "lait-amande-sans-sucre",
+      "nom": "Lait d'amande sans sucre ajouté",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 0.5,
+      "fibres_100g": 0.4,
+      "portion_std_g": 250,
+      "cg_portion": 0.3,
+      "astuces": [
+        "Vérifier l'étiquette de lait d'amande sans sucre ajouté pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter lait d'amande sans sucre ajouté sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Vérifier l'absence de sucre et d'amidon de riz."
+      ],
+      "alternative_ig_bas": "Vérifier l'absence de sucre et d'amidon de riz",
+      "vague": 4
+    },
+    {
+      "slug": "lait-coco-boisson",
+      "nom": "Boisson à la noix de coco sans sucre",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 2.5,
+      "fibres_100g": 0.2,
+      "portion_std_g": 250,
+      "cg_portion": 2.2,
+      "astuces": [
+        "Vérifier l'étiquette de boisson à la noix de coco sans sucre pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter boisson à la noix de coco sans sucre sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Lait d'amande non sucré (IG 25)."
+      ],
+      "alternative_ig_bas": "Lait d'amande non sucré (IG 25)",
+      "vague": 4
+    },
+    {
+      "slug": "lait-de-riz",
+      "nom": "Boisson végétale au riz",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 85,
+      "niveau": "eleve",
+      "glucides_100g": 10.5,
+      "fibres_100g": 0.1,
+      "portion_std_g": 250,
+      "cg_portion": 22.3,
+      "astuces": [
+        "Vérifier l'étiquette de boisson végétale au riz pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter boisson végétale au riz sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Lait de soja ou d'amande sans sucre (IG 25)."
+      ],
+      "alternative_ig_bas": "Lait de soja ou d'amande sans sucre (IG 25)",
+      "vague": 4
+    },
+    {
+      "slug": "fromage-blanc-nature",
+      "nom": "Fromage blanc nature",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 30,
+      "niveau": "bas",
+      "glucides_100g": 3.8,
+      "fibres_100g": 0.0,
+      "portion_std_g": 150,
+      "cg_portion": 1.7,
+      "astuces": [
+        "Vérifier l'étiquette de fromage blanc nature pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter fromage blanc nature sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Skyr nature ou yaourt grec."
+      ],
+      "alternative_ig_bas": "Skyr nature ou yaourt grec",
+      "vague": 4
+    },
+    {
+      "slug": "skyr-nature",
+      "nom": "Skyr nature",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 4.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 150,
+      "cg_portion": 1.5,
+      "astuces": [
+        "Vérifier l'étiquette de skyr nature pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter skyr nature sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Riche en protéines, parfait en base petit-déjeuner."
+      ],
+      "alternative_ig_bas": "Riche en protéines, parfait en base petit-déjeuner",
+      "vague": 4
+    },
+    {
+      "slug": "yaourt-grec",
+      "nom": "Yaourt à la grecque nature",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 3.5,
+      "fibres_100g": 0.0,
+      "portion_std_g": 150,
+      "cg_portion": 1.3,
+      "astuces": [
+        "Vérifier l'étiquette de yaourt à la grecque nature pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter yaourt à la grecque nature sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Associer à graines de chia et framboises."
+      ],
+      "alternative_ig_bas": "Associer à graines de chia et framboises",
+      "vague": 4
+    },
+    {
+      "slug": "kefir-de-lait",
+      "nom": "Kéfir de lait nature",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 30,
+      "niveau": "bas",
+      "glucides_100g": 4.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 200,
+      "cg_portion": 2.4,
+      "astuces": [
+        "Vérifier l'étiquette de kéfir de lait nature pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter kéfir de lait nature sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Yaourt nature ou skyr."
+      ],
+      "alternative_ig_bas": "Yaourt nature ou skyr",
+      "vague": 4
+    },
+    {
+      "slug": "emmental-comte",
+      "nom": "Comté / Emmental affiné",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 0,
+      "niveau": "bas",
+      "glucides_100g": 0.4,
+      "fibres_100g": 0.0,
+      "portion_std_g": 40,
+      "cg_portion": 0.0,
+      "astuces": [
+        "Vérifier l'étiquette de comté / emmental affiné pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter comté / emmental affiné sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Zéro glucide — parfait en collation protéinée."
+      ],
+      "alternative_ig_bas": "Zéro glucide — parfait en collation protéinée",
+      "vague": 4
+    },
+    {
+      "slug": "mozzarella",
+      "nom": "Mozzarella fraîche",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 0,
+      "niveau": "bas",
+      "glucides_100g": 1.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 60,
+      "cg_portion": 0.0,
+      "astuces": [
+        "Vérifier l'étiquette de mozzarella fraîche pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter mozzarella fraîche sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Feta ou chèvre frais."
+      ],
+      "alternative_ig_bas": "Feta ou chèvre frais",
+      "vague": 4
+    },
+    {
+      "slug": "jus-de-pomme",
+      "nom": "Jus de pomme clair",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 44,
+      "niveau": "bas",
+      "glucides_100g": 11.2,
+      "fibres_100g": 0.1,
+      "portion_std_g": 200,
+      "cg_portion": 9.9,
+      "astuces": [
+        "Vérifier l'étiquette de jus de pomme clair pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter jus de pomme clair sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Pomme entière fraîche avec peau (IG 36)."
+      ],
+      "alternative_ig_bas": "Pomme entière fraîche avec peau (IG 36)",
+      "vague": 4
+    },
+    {
+      "slug": "jus-de-raisin",
+      "nom": "Jus de raisin",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 55,
+      "niveau": "bas",
+      "glucides_100g": 15.5,
+      "fibres_100g": 0.1,
+      "portion_std_g": 200,
+      "cg_portion": 17.1,
+      "astuces": [
+        "Vérifier l'étiquette de jus de raisin pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter jus de raisin sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Eau pétillante citronnée ou infusion glacée."
+      ],
+      "alternative_ig_bas": "Eau pétillante citronnée ou infusion glacée",
+      "vague": 4
+    },
+    {
+      "slug": "cola-sucre",
+      "nom": "Soda au cola classique sucré",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 63,
+      "niveau": "moyen",
+      "glucides_100g": 10.6,
+      "fibres_100g": 0.0,
+      "portion_std_g": 330,
+      "cg_portion": 22.0,
+      "astuces": [
+        "Vérifier l'étiquette de soda au cola classique sucré pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter soda au cola classique sucré sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Eau pétillante + jus de citron vert frais."
+      ],
+      "alternative_ig_bas": "Eau pétillante + jus de citron vert frais",
+      "vague": 4
+    },
+    {
+      "slug": "the-glace-sucre",
+      "nom": "Thé glacé sucré du commerce",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 60,
+      "niveau": "moyen",
+      "glucides_100g": 7.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 330,
+      "cg_portion": 13.9,
+      "astuces": [
+        "Vérifier l'étiquette de thé glacé sucré du commerce pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter thé glacé sucré du commerce sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Thé vert ou rooibos infusé à froid maison."
+      ],
+      "alternative_ig_bas": "Thé vert ou rooibos infusé à froid maison",
+      "vague": 4
+    },
+    {
+      "slug": "boisson-energisante",
+      "nom": "Boisson énergisante sucrée",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 70,
+      "niveau": "eleve",
+      "glucides_100g": 11.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 250,
+      "cg_portion": 19.2,
+      "astuces": [
+        "Vérifier l'étiquette de boisson énergisante sucrée pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter boisson énergisante sucrée sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Café allongé sans sucre ou matcha nature."
+      ],
+      "alternative_ig_bas": "Café allongé sans sucre ou matcha nature",
+      "vague": 4
+    },
+    {
+      "slug": "chocolat-chaud-sucre",
+      "nom": "Chocolat chaud en poudre sucré",
+      "categorie": "Produits laitiers & Boissons végétales",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 11.5,
+      "fibres_100g": 0.8,
+      "portion_std_g": 250,
+      "cg_portion": 18.7,
+      "astuces": [
+        "Vérifier l'étiquette de chocolat chaud en poudre sucré pour choisir la version nature sans sucres ajoutés ni sirop de glucose.",
+        "Éviter chocolat chaud en poudre sucré sucré pris seul hors repas ; l'intégrer avec des graines de chia, cannelle de Ceylan ou oléagineux.",
+        "Si vous cherchez la boisson ou base lactée la plus stable le matin, comparer avec : Cacao cru 100 % dans lait soja sans sucre."
+      ],
+      "alternative_ig_bas": "Cacao cru 100 % dans lait soja sans sucre",
+      "vague": 4
+    },
+    {
+      "slug": "pain-perdu",
+      "nom": "Pain perdu maison sucré",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 68,
+      "niveau": "moyen",
+      "glucides_100g": 36.0,
+      "fibres_100g": 1.5,
+      "portion_std_g": 120,
+      "cg_portion": 29.4,
+      "astuces": [
+        "Ne jamais manger pain perdu maison sucré seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain intégral grillé + œuf + cannelle."
+      ],
+      "alternative_ig_bas": "Pain intégral grillé + œuf + cannelle",
+      "vague": 5
+    },
+    {
+      "slug": "crepe-froment",
+      "nom": "Crêpe sucrée au froment",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 66,
+      "niveau": "moyen",
+      "glucides_100g": 38.0,
+      "fibres_100g": 1.4,
+      "portion_std_g": 100,
+      "cg_portion": 25.1,
+      "astuces": [
+        "Éviter crêpe sucrée au froment seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Galette de sarrasin 100 % (IG 40) salée."
+      ],
+      "alternative_ig_bas": "Galette de sarrasin 100 % (IG 40) salée",
+      "vague": 5
+    },
+    {
+      "slug": "galette-sarrasin",
+      "nom": "Galette de sarrasin bretonne (nature)",
+      "categorie": "Plats & Accompagnements",
+      "ig": 40,
+      "niveau": "bas",
+      "glucides_100g": 28.0,
+      "fibres_100g": 3.2,
+      "portion_std_g": 110,
+      "cg_portion": 12.3,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster galette de sarrasin bretonne (nature).",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de galette de sarrasin bretonne (nature).",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Garnir d'œuf, fromage et épinards."
+      ],
+      "alternative_ig_bas": "Garnir d'œuf, fromage et épinards",
+      "vague": 5
+    },
+    {
+      "slug": "gaufre-sucree",
+      "nom": "Gaufre sucrée",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 76,
+      "niveau": "eleve",
+      "glucides_100g": 45.0,
+      "fibres_100g": 1.8,
+      "portion_std_g": 90,
+      "cg_portion": 30.8,
+      "astuces": [
+        "Éviter gaufre sucrée seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Gaufre maison à la farine de sarrasin ou lupin."
+      ],
+      "alternative_ig_bas": "Gaufre maison à la farine de sarrasin ou lupin",
+      "vague": 5
+    },
+    {
+      "slug": "nutella-pate-tartiner",
+      "nom": "Pâte à tartiner chocolat-noisette classique",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 55,
+      "niveau": "bas",
+      "glucides_100g": 57.5,
+      "fibres_100g": 3.4,
+      "portion_std_g": 20,
+      "cg_portion": 6.3,
+      "astuces": [
+        "Éviter pâte à tartiner chocolat-noisette classique seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Purée de noisettes 100 % + carré cacao 85 %."
+      ],
+      "alternative_ig_bas": "Purée de noisettes 100 % + carré cacao 85 %",
+      "vague": 5
+    },
+    {
+      "slug": "sirop-d-erable",
+      "nom": "Sirop d'érable pur",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 54,
+      "niveau": "bas",
+      "glucides_100g": 67.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 15,
+      "cg_portion": 5.4,
+      "astuces": [
+        "Éviter sirop d'érable pur seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Purée d'amandes blanches ou baies écrasées."
+      ],
+      "alternative_ig_bas": "Purée d'amandes blanches ou baies écrasées",
+      "vague": 5
+    },
+    {
+      "slug": "sirop-d-agave",
+      "nom": "Sirop d'agave",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 75.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 15,
+      "cg_portion": 2.8,
+      "astuces": [
+        "Éviter sirop d'agave seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Très riche en fructose : garder en très petite dose."
+      ],
+      "alternative_ig_bas": "Très riche en fructose : garder en très petite dose",
+      "vague": 5
+    },
+    {
+      "slug": "sucre-blanc",
+      "nom": "Sucre blanc de table (saccharose)",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 100.0,
+      "fibres_100g": 0.0,
+      "portion_std_g": 10,
+      "cg_portion": 6.5,
+      "astuces": [
+        "Éviter sucre blanc de table (saccharose) seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Cannelle de Ceylan, vanille pure ou limiter."
+      ],
+      "alternative_ig_bas": "Cannelle de Ceylan, vanille pure ou limiter",
+      "vague": 5
+    },
+    {
+      "slug": "sucre-de-coco",
+      "nom": "Sucre de fleur de coco",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 54,
+      "niveau": "bas",
+      "glucides_100g": 92.0,
+      "fibres_100g": 1.0,
+      "portion_std_g": 10,
+      "cg_portion": 5.0,
+      "astuces": [
+        "Éviter sucre de fleur de coco seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Reste un sucre libre : portion minime uniquement."
+      ],
+      "alternative_ig_bas": "Reste un sucre libre : portion minime uniquement",
+      "vague": 5
+    },
+    {
+      "slug": "biscuits-petit-beurre",
+      "nom": "Biscuits secs type Petit-Beurre",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 68,
+      "niveau": "moyen",
+      "glucides_100g": 74.0,
+      "fibres_100g": 2.5,
+      "portion_std_g": 35,
+      "cg_portion": 17.6,
+      "astuces": [
+        "Éviter biscuits secs type petit-beurre seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Carré chocolat 85 % + 15 g d'amandes."
+      ],
+      "alternative_ig_bas": "Carré chocolat 85 % + 15 g d'amandes",
+      "vague": 5
+    },
+    {
+      "slug": "madeleine",
+      "nom": "Madeleine classique",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 67,
+      "niveau": "moyen",
+      "glucides_100g": 56.0,
+      "fibres_100g": 1.8,
+      "portion_std_g": 45,
+      "cg_portion": 16.9,
+      "astuces": [
+        "Éviter madeleine classique seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Muffin maison poudre d'amande & farine complète."
+      ],
+      "alternative_ig_bas": "Muffin maison poudre d'amande & farine complète",
+      "vague": 5
+    },
+    {
+      "slug": "quatre-quarts",
+      "nom": "Gâteau quatre-quarts",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 53.0,
+      "fibres_100g": 1.4,
+      "portion_std_g": 50,
+      "cg_portion": 17.2,
+      "astuces": [
+        "Éviter gâteau quatre-quarts seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Fromage blanc + noix + framboises."
+      ],
+      "alternative_ig_bas": "Fromage blanc + noix + framboises",
+      "vague": 5
+    },
+    {
+      "slug": "barre-cerealier-commerce",
+      "nom": "Barre céréalière chocolatée",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 70,
+      "niveau": "eleve",
+      "glucides_100g": 66.0,
+      "fibres_100g": 4.0,
+      "portion_std_g": 25,
+      "cg_portion": 11.6,
+      "astuces": [
+        "Éviter barre céréalière chocolatée seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Poignée d'oléagineux + carré chocolat noir 85 %."
+      ],
+      "alternative_ig_bas": "Poignée d'oléagineux + carré chocolat noir 85 %",
+      "vague": 5
+    },
+    {
+      "slug": "noix-de-grenoble",
+      "nom": "Noix de Grenoble",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 7.0,
+      "fibres_100g": 6.7,
+      "portion_std_g": 30,
+      "cg_portion": 0.3,
+      "astuces": [
+        "Éviter noix de grenoble seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Lipides oméga-3 + fibres anti-pic."
+      ],
+      "alternative_ig_bas": "Lipides oméga-3 + fibres anti-pic",
+      "vague": 5
+    },
+    {
+      "slug": "noisettes",
+      "nom": "Noisettes décortiquées",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 6.5,
+      "fibres_100g": 9.7,
+      "portion_std_g": 30,
+      "cg_portion": 0.3,
+      "astuces": [
+        "Éviter noisettes décortiquées seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Encas IG ultra-bas par excellence."
+      ],
+      "alternative_ig_bas": "Encas IG ultra-bas par excellence",
+      "vague": 5
+    },
+    {
+      "slug": "noix-de-cajou",
+      "nom": "Noix de cajou nature",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 22.0,
+      "fibres_100g": 3.3,
+      "portion_std_g": 30,
+      "cg_portion": 1.6,
+      "astuces": [
+        "Éviter noix de cajou nature seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Amandes ou noix (moins glucidiques)."
+      ],
+      "alternative_ig_bas": "Amandes ou noix (moins glucidiques)",
+      "vague": 5
+    },
+    {
+      "slug": "pistaches",
+      "nom": "Pistaches grillées sans sel",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 16.0,
+      "fibres_100g": 10.3,
+      "portion_std_g": 30,
+      "cg_portion": 0.7,
+      "astuces": [
+        "Éviter pistaches grillées sans sel seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Excellent frein glycémique avant apéritif."
+      ],
+      "alternative_ig_bas": "Excellent frein glycémique avant apéritif",
+      "vague": 5
+    },
+    {
+      "slug": "graines-de-chia",
+      "nom": "Graines de chia",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 8.0,
+      "fibres_100g": 34.4,
+      "portion_std_g": 20,
+      "cg_portion": 0.2,
+      "astuces": [
+        "Éviter graines de chia seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Gel de fibres solubles puissant avec le liquide."
+      ],
+      "alternative_ig_bas": "Gel de fibres solubles puissant avec le liquide",
+      "vague": 5
+    },
+    {
+      "slug": "beurre-de-cacahuete",
+      "nom": "Beurre de cacahuète 100 % (sans sucre)",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 18,
+      "niveau": "bas",
+      "glucides_100g": 12.0,
+      "fibres_100g": 8.5,
+      "portion_std_g": 20,
+      "cg_portion": 0.4,
+      "astuces": [
+        "Éviter beurre de cacahuète 100 % (sans sucre) seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Purée d'amandes complètes 100 %."
+      ],
+      "alternative_ig_bas": "Purée d'amandes complètes 100 %",
+      "vague": 5
+    },
+    {
+      "slug": "glace-vanille",
+      "nom": "Crème glacée à la vanille",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 61,
+      "niveau": "moyen",
+      "glucides_100g": 24.0,
+      "fibres_100g": 0.5,
+      "portion_std_g": 80,
+      "cg_portion": 11.7,
+      "astuces": [
+        "Éviter crème glacée à la vanille seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Yaourt grec glacé aux framboises écrasées."
+      ],
+      "alternative_ig_bas": "Yaourt grec glacé aux framboises écrasées",
+      "vague": 5
+    },
+    {
+      "slug": "sorbet-fruits",
+      "nom": "Sorbet plein fruit sucré",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 28.0,
+      "fibres_100g": 1.2,
+      "portion_std_g": 80,
+      "cg_portion": 14.6,
+      "astuces": [
+        "Éviter sorbet plein fruit sucré seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Baies surgelées mixées au yaourt nature."
+      ],
+      "alternative_ig_bas": "Baies surgelées mixées au yaourt nature",
+      "vague": 5
+    },
+    {
+      "slug": "pop-corn-nature",
+      "nom": "Pop-corn nature soufflé à l'air",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 65,
+      "niveau": "moyen",
+      "glucides_100g": 63.0,
+      "fibres_100g": 14.0,
+      "portion_std_g": 25,
+      "cg_portion": 10.2,
+      "astuces": [
+        "Éviter pop-corn nature soufflé à l'air seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Graines de courge grillées ou amandes."
+      ],
+      "alternative_ig_bas": "Graines de courge grillées ou amandes",
+      "vague": 5
+    },
+    {
+      "slug": "millet",
+      "nom": "Millet cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 71,
+      "niveau": "eleve",
+      "glucides_100g": 23.0,
+      "fibres_100g": 1.3,
+      "portion_std_g": 150,
+      "cg_portion": 24.5,
+      "astuces": [
+        "Cuire millet cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer millet cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Sarrasin cuit (IG 40) ou quinoa (IG 53)."
+      ],
+      "alternative_ig_bas": "Sarrasin cuit (IG 40) ou quinoa (IG 53)",
+      "vague": 5
+    },
+    {
+      "slug": "amarante",
+      "nom": "Graines d'amarante soufflées ou cuites",
+      "categorie": "Féculents & Céréales",
+      "ig": 68,
+      "niveau": "moyen",
+      "glucides_100g": 60.0,
+      "fibres_100g": 6.7,
+      "portion_std_g": 40,
+      "cg_portion": 16.3,
+      "astuces": [
+        "Cuire graines d'amarante soufflées ou cuites al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer graines d'amarante soufflées ou cuites à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Flocons d'avoine ou graines de chia."
+      ],
+      "alternative_ig_bas": "Flocons d'avoine ou graines de chia",
+      "vague": 5
+    },
+    {
+      "slug": "epeautre-cuit",
+      "nom": "Grand épeautre en grains cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 45,
+      "niveau": "bas",
+      "glucides_100g": 24.0,
+      "fibres_100g": 3.9,
+      "portion_std_g": 150,
+      "cg_portion": 16.2,
+      "astuces": [
+        "Cuire grand épeautre en grains cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer grand épeautre en grains cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Orge perlé ou riz basmati complet."
+      ],
+      "alternative_ig_bas": "Orge perlé ou riz basmati complet",
+      "vague": 5
+    },
+    {
+      "slug": "petit-epeautre",
+      "nom": "Petit épeautre de Haute-Provence cuit",
+      "categorie": "Féculents & Céréales",
+      "ig": 40,
+      "niveau": "bas",
+      "glucides_100g": 23.0,
+      "fibres_100g": 4.2,
+      "portion_std_g": 150,
+      "cg_portion": 13.8,
+      "astuces": [
+        "Cuire petit épeautre de haute-provence cuit al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer petit épeautre de haute-provence cuit à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Lentilles vertes ou boulgour complet."
+      ],
+      "alternative_ig_bas": "Lentilles vertes ou boulgour complet",
+      "vague": 5
+    },
+    {
+      "slug": "avoine-instantane",
+      "nom": "Porridge flocon d'avoine instantané (très cuit)",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 79,
+      "niveau": "eleve",
+      "glucides_100g": 60.0,
+      "fibres_100g": 8.5,
+      "portion_std_g": 45,
+      "cg_portion": 21.3,
+      "astuces": [
+        "Éviter porridge flocon d'avoine instantané (très cuit) seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Flocons d'avoine entiers trempés à froid (overnight)."
+      ],
+      "alternative_ig_bas": "Flocons d'avoine entiers trempés à froid (overnight)",
+      "vague": 5
+    },
+    {
+      "slug": "tapioca",
+      "nom": "Perles de tapioca cuites",
+      "categorie": "Féculents & Céréales",
+      "ig": 81,
+      "niveau": "eleve",
+      "glucides_100g": 22.0,
+      "fibres_100g": 0.2,
+      "portion_std_g": 150,
+      "cg_portion": 26.7,
+      "astuces": [
+        "Cuire perles de tapioca cuites al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer perles de tapioca cuites à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Pudding de graines de chia au lait d'amande (IG 20)."
+      ],
+      "alternative_ig_bas": "Pudding de graines de chia au lait d'amande (IG 20)",
+      "vague": 5
+    },
+    {
+      "slug": "vermicelles-de-riz",
+      "nom": "Nouilles / vermicelles de riz blancs",
+      "categorie": "Féculents & Céréales",
+      "ig": 61,
+      "niveau": "moyen",
+      "glucides_100g": 25.0,
+      "fibres_100g": 1.0,
+      "portion_std_g": 150,
+      "cg_portion": 22.9,
+      "astuces": [
+        "Cuire nouilles / vermicelles de riz blancs al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Laisser refroidir nouilles / vermicelles de riz blancs 12 h au frais puis réchauffer doucement crée de l'amidon résistant, moins vite absorbé.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Nouilles de sarrasin soba (IG 46) ou konjac."
+      ],
+      "alternative_ig_bas": "Nouilles de sarrasin soba (IG 46) ou konjac",
+      "vague": 5
+    },
+    {
+      "slug": "nouilles-soba",
+      "nom": "Nouilles soba au sarrasin",
+      "categorie": "Féculents & Céréales",
+      "ig": 46,
+      "niveau": "bas",
+      "glucides_100g": 21.0,
+      "fibres_100g": 2.5,
+      "portion_std_g": 150,
+      "cg_portion": 14.5,
+      "astuces": [
+        "Cuire nouilles soba au sarrasin al dente sans surcuisson : une cuisson courte préserve l'amidon intact et limite la hausse d'IG.",
+        "Associer nouilles soba au sarrasin à 150 g de légumes verts riches en fibres et une source de protéines (œufs, poisson, tofu) dès le début du repas.",
+        "Ajouter 1 c. à soupe d'huile d'olive ou de vinaigre dans l'assiette, ou tester l'échange vers : Spaghettis complets al dente (IG 37)."
+      ],
+      "alternative_ig_bas": "Spaghettis complets al dente (IG 37)",
+      "vague": 5
+    },
+    {
+      "slug": "pizza-pate-blanche",
+      "nom": "Pizza sur pâte blanche (Margherita)",
+      "categorie": "Plats & Accompagnements",
+      "ig": 70,
+      "niveau": "eleve",
+      "glucides_100g": 31.0,
+      "fibres_100g": 2.0,
+      "portion_std_g": 250,
+      "cg_portion": 54.2,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster pizza sur pâte blanche (margherita).",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de pizza sur pâte blanche (margherita).",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Salade verte vinaigrée en entrée avant 2 parts."
+      ],
+      "alternative_ig_bas": "Salade verte vinaigrée en entrée avant 2 parts",
+      "vague": 6
+    },
+    {
+      "slug": "burger-pain-brioche",
+      "nom": "Burger pain blanc/brioché",
+      "categorie": "Plats & Accompagnements",
+      "ig": 66,
+      "niveau": "moyen",
+      "glucides_100g": 26.0,
+      "fibres_100g": 1.8,
+      "portion_std_g": 220,
+      "cg_portion": 37.8,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster burger pain blanc/brioché.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de burger pain blanc/brioché.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Salade en entrée + remplacer les frites par salade."
+      ],
+      "alternative_ig_bas": "Salade en entrée + remplacer les frites par salade",
+      "vague": 6
+    },
+    {
+      "slug": "tacos-galette-ble",
+      "nom": "Wrap / Tortilla de blé blanc",
+      "categorie": "Plats & Accompagnements",
+      "ig": 55,
+      "niveau": "bas",
+      "glucides_100g": 47.0,
+      "fibres_100g": 3.2,
+      "portion_std_g": 60,
+      "cg_portion": 15.5,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster wrap / tortilla de blé blanc.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de wrap / tortilla de blé blanc.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Tortilla complète ou feuille de salade."
+      ],
+      "alternative_ig_bas": "Tortilla complète ou feuille de salade",
+      "vague": 6
+    },
+    {
+      "slug": "sushi-maki",
+      "nom": "Sushis / Makis (riz vinaigré sucré)",
+      "categorie": "Plats & Accompagnements",
+      "ig": 60,
+      "niveau": "moyen",
+      "glucides_100g": 29.0,
+      "fibres_100g": 0.8,
+      "portion_std_g": 180,
+      "cg_portion": 31.3,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster sushis / makis (riz vinaigré sucré).",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de sushis / makis (riz vinaigré sucré).",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Sashimis + soupe miso + edamame en entrée."
+      ],
+      "alternative_ig_bas": "Sashimis + soupe miso + edamame en entrée",
+      "vague": 6
+    },
+    {
+      "slug": "risotto-riz-arborio",
+      "nom": "Risotto crémeux au riz Arborio",
+      "categorie": "Plats & Accompagnements",
+      "ig": 69,
+      "niveau": "moyen",
+      "glucides_100g": 22.0,
+      "fibres_100g": 0.8,
+      "portion_std_g": 220,
+      "cg_portion": 33.4,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster risotto crémeux au riz arborio.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de risotto crémeux au riz arborio.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Orzotto à l'orge perlé (IG 28) ou sarrasinotto."
+      ],
+      "alternative_ig_bas": "Orzotto à l'orge perlé (IG 28) ou sarrasinotto",
+      "vague": 6
+    },
+    {
+      "slug": "paella",
+      "nom": "Paella au riz rond",
+      "categorie": "Plats & Accompagnements",
+      "ig": 62,
+      "niveau": "moyen",
+      "glucides_100g": 20.0,
+      "fibres_100g": 1.2,
+      "portion_std_g": 250,
+      "cg_portion": 31.0,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster paella au riz rond.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de paella au riz rond.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Version riz basmati complet + légumes + fruits de mer."
+      ],
+      "alternative_ig_bas": "Version riz basmati complet + légumes + fruits de mer",
+      "vague": 6
+    },
+    {
+      "slug": "taboule-libanais",
+      "nom": "Taboulé traditionnel au persil et boulgour",
+      "categorie": "Plats & Accompagnements",
+      "ig": 42,
+      "niveau": "bas",
+      "glucides_100g": 14.0,
+      "fibres_100g": 3.5,
+      "portion_std_g": 150,
+      "cg_portion": 8.8,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster taboulé traditionnel au persil et boulgour.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de taboulé traditionnel au persil et boulgour.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Riche en persil, citron et huile d'olive : très stable."
+      ],
+      "alternative_ig_bas": "Riche en persil, citron et huile d'olive : très stable",
+      "vague": 6
+    },
+    {
+      "slug": "salade-cesar",
+      "nom": "Salade César (sans gros croûtons)",
+      "categorie": "Plats & Accompagnements",
+      "ig": 25,
+      "niveau": "bas",
+      "glucides_100g": 4.5,
+      "fibres_100g": 2.2,
+      "portion_std_g": 250,
+      "cg_portion": 2.8,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster salade césar (sans gros croûtons).",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de salade césar (sans gros croûtons).",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Protéines + fibres = repas quasi neutre."
+      ],
+      "alternative_ig_bas": "Protéines + fibres = repas quasi neutre",
+      "vague": 6
+    },
+    {
+      "slug": "ratatouille",
+      "nom": "Ratatouille maison",
+      "categorie": "Plats & Accompagnements",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 4.2,
+      "fibres_100g": 2.4,
+      "portion_std_g": 200,
+      "cg_portion": 1.3,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster ratatouille maison.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de ratatouille maison.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Accompagnement idéal pour baisser l'IG du repas."
+      ],
+      "alternative_ig_bas": "Accompagnement idéal pour baisser l'IG du repas",
+      "vague": 6
+    },
+    {
+      "slug": "soupe-potiron-pomme-terre",
+      "nom": "Velouté potiron & pomme de terre",
+      "categorie": "Plats & Accompagnements",
+      "ig": 72,
+      "niveau": "eleve",
+      "glucides_100g": 7.5,
+      "fibres_100g": 1.6,
+      "portion_std_g": 250,
+      "cg_portion": 13.5,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster velouté potiron & pomme de terre.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de velouté potiron & pomme de terre.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Soupe de légumes verts non mixée + lentilles."
+      ],
+      "alternative_ig_bas": "Soupe de légumes verts non mixée + lentilles",
+      "vague": 6
+    },
+    {
+      "slug": "soupe-lentilles",
+      "nom": "Soupe épaisse aux lentilles et légumes",
+      "categorie": "Plats & Accompagnements",
+      "ig": 30,
+      "niveau": "bas",
+      "glucides_100g": 10.5,
+      "fibres_100g": 4.8,
+      "portion_std_g": 250,
+      "cg_portion": 7.9,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster soupe épaisse aux lentilles et légumes.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de soupe épaisse aux lentilles et légumes.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Entrée rassasiante à IG bas."
+      ],
+      "alternative_ig_bas": "Entrée rassasiante à IG bas",
+      "vague": 6
+    },
+    {
+      "slug": "lasagnes-bolognaise",
+      "nom": "Lasagnes bolognaise maison",
+      "categorie": "Plats & Accompagnements",
+      "ig": 52,
+      "niveau": "bas",
+      "glucides_100g": 14.0,
+      "fibres_100g": 1.6,
+      "portion_std_g": 280,
+      "cg_portion": 20.4,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster lasagnes bolognaise maison.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de lasagnes bolognaise maison.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Salade verte vinaigrée avant les lasagnes."
+      ],
+      "alternative_ig_bas": "Salade verte vinaigrée avant les lasagnes",
+      "vague": 6
+    },
+    {
+      "slug": "quiche-lorraine",
+      "nom": "Quiche lorraine",
+      "categorie": "Plats & Accompagnements",
+      "ig": 48,
+      "niveau": "bas",
+      "glucides_100g": 17.5,
+      "fibres_100g": 1.1,
+      "portion_std_g": 180,
+      "cg_portion": 15.1,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster quiche lorraine.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de quiche lorraine.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Quiche sans pâte ou pâte brisée complète + salade."
+      ],
+      "alternative_ig_bas": "Quiche sans pâte ou pâte brisée complète + salade",
+      "vague": 6
+    },
+    {
+      "slug": "omelette-champignons",
+      "nom": "Omelette nature ou aux champignons",
+      "categorie": "Plats & Accompagnements",
+      "ig": 0,
+      "niveau": "bas",
+      "glucides_100g": 1.2,
+      "fibres_100g": 0.6,
+      "portion_std_g": 160,
+      "cg_portion": 0.0,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster omelette nature ou aux champignons.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de omelette nature ou aux champignons.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Zéro glucide — référence anti-coup de barre."
+      ],
+      "alternative_ig_bas": "Zéro glucide — référence anti-coup de barre",
+      "vague": 6
+    },
+    {
+      "slug": "saumon-legumes",
+      "nom": "Pavé de saumon & poêlée de légumes",
+      "categorie": "Plats & Accompagnements",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 2.5,
+      "fibres_100g": 2.0,
+      "portion_std_g": 260,
+      "cg_portion": 1.0,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster pavé de saumon & poêlée de légumes.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de pavé de saumon & poêlée de légumes.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Repas complet oméga-3 + protéines + fibres."
+      ],
+      "alternative_ig_bas": "Repas complet oméga-3 + protéines + fibres",
+      "vague": 6
+    },
+    {
+      "slug": "steak-haricots-verts",
+      "nom": "Bavette ou poulet grillé + haricots verts",
+      "categorie": "Plats & Accompagnements",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 3.0,
+      "fibres_100g": 2.8,
+      "portion_std_g": 250,
+      "cg_portion": 1.1,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster bavette ou poulet grillé + haricots verts.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de bavette ou poulet grillé + haricots verts.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Base idéale si peu de glucides l'accompagnent."
+      ],
+      "alternative_ig_bas": "Base idéale si peu de glucides l'accompagnent",
+      "vague": 6
+    },
+    {
+      "slug": "choucroute-garnie",
+      "nom": "Choucroute au chou fermenté (sans pomme de terre)",
+      "categorie": "Plats & Accompagnements",
+      "ig": 20,
+      "niveau": "bas",
+      "glucides_100g": 3.5,
+      "fibres_100g": 2.6,
+      "portion_std_g": 250,
+      "cg_portion": 1.8,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster choucroute au chou fermenté (sans pomme de terre).",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de choucroute au chou fermenté (sans pomme de terre).",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Chou fermenté très favorable à la tolérance glucidique."
+      ],
+      "alternative_ig_bas": "Chou fermenté très favorable à la tolérance glucidique",
+      "vague": 6
+    },
+    {
+      "slug": "cassoulet-haricots-blancs",
+      "nom": "Cassoulet aux haricots blancs",
+      "categorie": "Plats & Accompagnements",
+      "ig": 35,
+      "niveau": "bas",
+      "glucides_100g": 11.5,
+      "fibres_100g": 5.2,
+      "portion_std_g": 300,
+      "cg_portion": 12.1,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster cassoulet aux haricots blancs.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de cassoulet aux haricots blancs.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Les haricots blancs donnent un IG bas malgré la richesse."
+      ],
+      "alternative_ig_bas": "Les haricots blancs donnent un IG bas malgré la richesse",
+      "vague": 6
+    },
+    {
+      "slug": "chili-sin-carne",
+      "nom": "Chili haricots rouges & maïs",
+      "categorie": "Plats & Accompagnements",
+      "ig": 32,
+      "niveau": "bas",
+      "glucides_100g": 12.5,
+      "fibres_100g": 5.6,
+      "portion_std_g": 280,
+      "cg_portion": 11.2,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster chili haricots rouges & maïs.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de chili haricots rouges & maïs.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Privilégier sans riz blanc ou avec riz basmati."
+      ],
+      "alternative_ig_bas": "Privilégier sans riz blanc ou avec riz basmati",
+      "vague": 6
+    },
+    {
+      "slug": "dahl-lentilles-corail",
+      "nom": "Dahl de lentilles corail au lait de coco",
+      "categorie": "Plats & Accompagnements",
+      "ig": 28,
+      "niveau": "bas",
+      "glucides_100g": 13.0,
+      "fibres_100g": 4.5,
+      "portion_std_g": 260,
+      "cg_portion": 9.5,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster dahl de lentilles corail au lait de coco.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de dahl de lentilles corail au lait de coco.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Épices + coco + lentilles = glycémie très lissée."
+      ],
+      "alternative_ig_bas": "Épices + coco + lentilles = glycémie très lissée",
+      "vague": 6
+    },
+    {
+      "slug": "falafels-pois-chiches",
+      "nom": "Falafels de pois chiches",
+      "categorie": "Plats & Accompagnements",
+      "ig": 38,
+      "niveau": "bas",
+      "glucides_100g": 21.0,
+      "fibres_100g": 6.2,
+      "portion_std_g": 120,
+      "cg_portion": 9.6,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster falafels de pois chiches.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de falafels de pois chiches.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Servir dans une grande assiette crudités/tahini."
+      ],
+      "alternative_ig_bas": "Servir dans une grande assiette crudités/tahini",
+      "vague": 6
+    },
+    {
+      "slug": "pain-hamburger",
+      "nom": "Pain à burger moelleux industriel",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 78,
+      "niveau": "eleve",
+      "glucides_100g": 49.0,
+      "fibres_100g": 2.4,
+      "portion_std_g": 60,
+      "cg_portion": 22.9,
+      "astuces": [
+        "Ne jamais manger pain à burger moelleux industriel seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain bun complet au levain ou champignon portobello."
+      ],
+      "alternative_ig_bas": "Pain bun complet au levain ou champignon portobello",
+      "vague": 6
+    },
+    {
+      "slug": "pain-pita-blanc",
+      "nom": "Pain pita blanc",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 68,
+      "niveau": "moyen",
+      "glucides_100g": 52.0,
+      "fibres_100g": 2.2,
+      "portion_std_g": 60,
+      "cg_portion": 21.2,
+      "astuces": [
+        "Ne jamais manger pain pita blanc seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Pain pita complet aux graines."
+      ],
+      "alternative_ig_bas": "Pain pita complet aux graines",
+      "vague": 6
+    },
+    {
+      "slug": "bagel-blanc",
+      "nom": "Bagel nature farine blanche",
+      "categorie": "Pains & Viennoiseries",
+      "ig": 72,
+      "niveau": "eleve",
+      "glucides_100g": 50.0,
+      "fibres_100g": 2.3,
+      "portion_std_g": 85,
+      "cg_portion": 30.6,
+      "astuces": [
+        "Ne jamais manger bagel nature farine blanche seul à jeun : l'associer d'abord à des protéines (œufs, fromage blanc, sardines) et des lipides.",
+        "Congeler puis passer au grille-pain le pain avant consommation augmente la part d'amidon résistant et adoucit le pic.",
+        "Privilégier une portion mesurée en fin de repas ou remplacer au quotidien par : Bagel complet garni saumon/avocat/fromage frais."
+      ],
+      "alternative_ig_bas": "Bagel complet garni saumon/avocat/fromage frais",
+      "vague": 6
+    },
+    {
+      "slug": "biscuit-aperitif-bretzel",
+      "nom": "Bretzels / biscuits apéritifs soufflés",
+      "categorie": "Petits-déjeuners & Encas",
+      "ig": 80,
+      "niveau": "eleve",
+      "glucides_100g": 74.0,
+      "fibres_100g": 2.8,
+      "portion_std_g": 30,
+      "cg_portion": 17.8,
+      "astuces": [
+        "Éviter bretzels / biscuits apéritifs soufflés seul à jeun au réveil : le matin, la sensibilité aux glucides rapides accentue le coup de barre à 10 h 30.",
+        "Associer à une base salée ou riche en protéines (œufs, fromage blanc, amandes) et des fibres avant toute touche sucrée.",
+        "Limiter la portion pesée à table ou remplacer progressivement par : Olives vertes, radis, pistaches ou amandes (IG 15)."
+      ],
+      "alternative_ig_bas": "Olives vertes, radis, pistaches ou amandes (IG 15)",
+      "vague": 6
+    },
+    {
+      "slug": "ketchup",
+      "nom": "Sauce ketchup classique",
+      "categorie": "Plats & Accompagnements",
+      "ig": 55,
+      "niveau": "bas",
+      "glucides_100g": 25.0,
+      "fibres_100g": 0.4,
+      "portion_std_g": 20,
+      "cg_portion": 2.8,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster sauce ketchup classique.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de sauce ketchup classique.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Moutarde de Dijon (IG 15) ou coulis de tomate pur."
+      ],
+      "alternative_ig_bas": "Moutarde de Dijon (IG 15) ou coulis de tomate pur",
+      "vague": 6
+    },
+    {
+      "slug": "sauce-barbecue",
+      "nom": "Sauce barbecue sucrée",
+      "categorie": "Plats & Accompagnements",
+      "ig": 62,
+      "niveau": "moyen",
+      "glucides_100g": 35.0,
+      "fibres_100g": 0.6,
+      "portion_std_g": 20,
+      "cg_portion": 4.3,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster sauce barbecue sucrée.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de sauce barbecue sucrée.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Vinaigrette moutarde, herbes et huile d'olive."
+      ],
+      "alternative_ig_bas": "Vinaigrette moutarde, herbes et huile d'olive",
+      "vague": 6
+    },
+    {
+      "slug": "vinaigre-de-cidre",
+      "nom": "Vinaigre de cidre",
+      "categorie": "Plats & Accompagnements",
+      "ig": 5,
+      "niveau": "bas",
+      "glucides_100g": 0.9,
+      "fibres_100g": 0.0,
+      "portion_std_g": 15,
+      "cg_portion": 0.0,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster vinaigre de cidre.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de vinaigre de cidre.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : 1 c. à s. dans l'eau ou en vinaigrette avant repas."
+      ],
+      "alternative_ig_bas": "1 c. à s. dans l'eau ou en vinaigrette avant repas",
+      "vague": 6
+    },
+    {
+      "slug": "moutarde-dijon",
+      "nom": "Moutarde de Dijon",
+      "categorie": "Plats & Accompagnements",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 3.0,
+      "fibres_100g": 3.5,
+      "portion_std_g": 10,
+      "cg_portion": 0.0,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster moutarde de dijon.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de moutarde de dijon.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Condiment quasi sans sucre."
+      ],
+      "alternative_ig_bas": "Condiment quasi sans sucre",
+      "vague": 6
+    },
+    {
+      "slug": "olives-vertes-noires",
+      "nom": "Olives vertes ou noires",
+      "categorie": "Plats & Accompagnements",
+      "ig": 15,
+      "niveau": "bas",
+      "glucides_100g": 1.5,
+      "fibres_100g": 3.2,
+      "portion_std_g": 35,
+      "cg_portion": 0.1,
+      "astuces": [
+        "Commencer le repas par une assiette de légumes riches en fibres avant de déguster olives vertes ou noires.",
+        "Surveiller la quantité de glucides cachés dans les sauces ou accompagnements de olives vertes ou noires.",
+        "Marcher 10 minutes juste après ce plat ou privilégier l'option plus stable : Apéritif parfait IG très bas."
+      ],
+      "alternative_ig_bas": "Apéritif parfait IG très bas",
+      "vague": 6
+    }
+  ]
+}
